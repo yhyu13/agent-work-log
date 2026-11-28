@@ -403,5 +403,48 @@
         "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
       }
     ]
+  },
+  {
+    "date": "2026-11-28",
+    "window": "2026-11-28 00:00 → 2026-11-28 23:30（上海时间）",
+    "summary": "定时任务在 23:30（上海时间）触发。通过 GitHub 搜索刷新 author:yhyu13 名下这一天更新的公开 PR，共抓到 23 条：15 条已合并、8 条开着，覆盖四个仓库。dsh-sync-kit 是新仓库，7 条全合并（仓库初始化、CI 六道闸、远程配对文档）。PullYourselfUpApp 11 条（4 合并 7 开，多为日报补录与营销句体检/看板修复）。yhyu13.github.io 3 条全合并（PBL 数学归档迁回与对谈剪辑）。AgentSkillsVault 2 条（1 合并 1 开，skill 新增）。prs_raw.json 从 379 条更新到 401 条（新增 23 条、移除 1 条已更新到今天的旧条目）。记忆库无新写入，15 条候选经验仍未批准，没有写新规则。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按定时任务要求执行每日提交：确认上海日期为 2026-11-28，刷新 PR 搜索窗口为 2026-11-27T16:00:00Z 到 2026-11-28T15:59:59Z，抓到 23 条 PR 并合并进 data/prs_raw.json。只提交本仓公开文件，不改 .github/workflows，不强推。",
+        "status": "只做脱敏公开发布，没有批准记忆库经验，没有新建 MCP 或 skill。",
+        "evidence": "gh search prs 返回 total 23 条，incomplete_results 为 false；prs_raw.json 更新后 401 条；build_public.py 生成最新页面。"
+      },
+      {
+        "repo": "yhyu13/dsh-sync-kit",
+        "work": "#1 到 #7 共 7 条全部合并：仓库初始化、自带插件副本哈希闸、DSH_SYNC_PKG 路径修复、远程/VPN 配对文档、Windows runner CI 六道闸、Node 20 弃用修复、VERIFY.md 验证记录。这是第一次在这个仓库记录到公开更新。",
+        "status": "只记录公开元数据，不写具体提交内容，不写 issue 正文。",
+        "evidence": "所有条目 state 为 merged，pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "#412、#413、#405、#416 已合并（分支远端全景、11-28 晚报、营销页两日节、早报补发）；#398、#401、#402、#404、#408、#409、#410 开着（daily-brief 晚报节、CURR 空样本修复、营销宣传句删改、产品/UI/UX/测试页 11-27/28 补录）。共 11 条，4 合并 7 开。",
+        "status": "只记录公开元数据，不写具体提交内容，不写 issue 正文。",
+        "evidence": "gh api 逐条取 merged_at；merged 的条目 pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "yhyu13/yhyu13.github.io",
+        "work": "#45、#46、#47 已合并：Huberman 对谈剪辑、PBL 数学 PD3-To-C 归档发布及随后的 revert 迁回。共 3 条全合并。",
+        "status": "只记录公开元数据，不写具体提交内容。",
+        "evidence": "所有条目 state 为 merged，pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "yhyu13/AgentSkillsVault",
+        "work": "#62 已合并（aris-install-and-run skill，tier0）；#63 开着（ink-studio-pixel-3d 新增 skill）。共 2 条，1 合并 1 开。",
+        "status": "只记录公开元数据，不写具体提交内容。",
+        "evidence": "gh api 逐条取 merged_at。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "记忆库文件未修改（最后修改时间停留在之前）。仍为 15 条候选经验，没有达到批准门槛的条目。",
+        "status": "没有批准任何经验，没有新建 MCP 或 skill。",
+        "evidence": "只读 sqlite 的 lessons 表状态，无写入；15 条均为 candidate，文件修改时间未变。"
+      }
+    ]
   }
 ]

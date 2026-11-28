@@ -1,5 +1,5 @@
 {
-  "total_count": 379,
+  "total_count": 401,
   "incomplete_results": false,
   "items": [
     {
@@ -3783,11 +3783,231 @@
       }
     },
     {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/63",
+      "number": 63,
+      "title": "feat(skills): 新增 ink-studio-pixel-3d（tier0，容量 10.0）",
+      "state": "open",
+      "updated_at": "2026-11-28T13:23:21Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/416",
+      "number": 416,
+      "title": "docs(reports): 2026-11-28 早报补发节（08:00 漏发，20:22 补发）【绿】",
+      "state": "merged",
+      "updated_at": "2026-11-28T12:26:21Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T12:26:21Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/413",
+      "number": 413,
+      "title": "docs(reports): 2026-11-28 晚报节——两次合入、七人自报断线、派工核对【绿】",
+      "state": "merged",
+      "updated_at": "2026-11-28T12:05:29Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T12:05:28Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/62",
+      "number": 62,
+      "title": "feat(skill): aris-install-and-run — ARIS 更新与三宿主接入 runbook（tier0, 10.0, 8.45 HIGH）",
+      "state": "merged",
+      "updated_at": "2026-11-28T12:03:20Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T12:03:20Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/412",
+      "number": 412,
+      "title": "docs(reports): 分支与远端全景——每条开放 PR 的基线、检查与可合状态【绿】",
+      "state": "merged",
+      "updated_at": "2026-11-28T09:58:46Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T09:58:45Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/yhyu13.github.io/pull/47",
+      "number": 47,
+      "title": "revert(pbl-math): move PBL archive to its own Pages repo",
+      "state": "merged",
+      "updated_at": "2026-11-28T09:12:34Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T09:10:52Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/yhyu13.github.io/pull/46",
+      "number": 46,
+      "title": "feat(pbl-math): publish Math PBL PD3-To-C project archive",
+      "state": "merged",
+      "updated_at": "2026-11-28T09:12:31Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T09:06:26Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/410",
+      "number": 410,
+      "title": "docs(reports): 测试页补 11-27/11-28 当日节 + #401 复核结论【绿】",
+      "state": "open",
+      "updated_at": "2026-11-28T09:17:36Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/409",
+      "number": 409,
+      "title": "docs(reports): 补录 UI/UX 11-27 和 11-28 日报【绿】",
+      "state": "open",
+      "updated_at": "2026-11-28T09:17:33Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-sync-kit/pull/7",
+      "number": 7,
+      "title": "docs: VERIFY.md 记录 CI 复跑与两次运行结果",
+      "state": "merged",
+      "updated_at": "2026-11-28T05:58:04Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T05:57:59Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-sync-kit/pull/6",
+      "number": 6,
+      "title": "ci: actions 升到 v5，去掉 Node 20 弃用告警",
+      "state": "merged",
+      "updated_at": "2026-11-28T05:55:01Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T05:54:56Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-sync-kit/pull/5",
+      "number": 5,
+      "title": "ci: 在 Windows runner 上跑六道闸，README 加状态徽章",
+      "state": "merged",
+      "updated_at": "2026-11-28T05:52:15Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T05:52:05Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-sync-kit/pull/4",
+      "number": 4,
+      "title": "docs: 验证存档覆盖全部六道闸（58 哈希 + 66 用例）",
+      "state": "merged",
+      "updated_at": "2026-11-28T05:48:48Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T05:48:44Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/408",
+      "number": 408,
+      "title": "docs(reports): 产品页补 11-27 / 11-28 两日节（11-27 迟补）【绿】",
+      "state": "open",
+      "updated_at": "2026-11-28T09:17:30Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/405",
+      "number": 405,
+      "title": "docs(reports): 营销页补 11-27 / 11-28 两日节【绿】",
+      "state": "merged",
+      "updated_at": "2026-11-28T09:44:59Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T09:44:59Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/404",
+      "number": 404,
+      "title": "fix(marketing): 物料侧宣传句体检——删不可实测时长/效率句 + 禁词归零【黄】",
+      "state": "open",
+      "updated_at": "2026-11-28T09:17:44Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/402",
+      "number": 402,
+      "title": "fix(marketing): 删掉产品做不到的宣传句 + 宣传句闸进 npm test【黄】",
+      "state": "open",
+      "updated_at": "2026-11-28T09:17:41Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/401",
+      "number": 401,
+      "title": "fix(board): CURR 空样本显示「样本不足」而不是 0%【黄】",
+      "state": "open",
+      "updated_at": "2026-11-28T09:17:39Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/yhyu13.github.io/pull/45",
+      "number": 45,
+      "title": "feat(decks): add the Huberman x Greene and Huberman x Edgley cuts",
+      "state": "merged",
+      "updated_at": "2026-11-28T01:53:24Z",
+      "pull_request": {
+        "merged_at": "2026-11-28T01:53:24Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-sync-kit/pull/3",
+      "number": 3,
+      "title": "docs: 第 9 节 远程/VPN 配对（手动地址 + 角色方向）",
+      "state": "merged",
+      "updated_at": "2026-11-27T17:40:18Z",
+      "pull_request": {
+        "merged_at": "2026-11-27T17:40:13Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-sync-kit/pull/2",
+      "number": 2,
+      "title": "fix: DSH_SYNC_PKG 同时接受包根目录与 src 目录",
+      "state": "merged",
+      "updated_at": "2026-11-27T17:34:49Z",
+      "pull_request": {
+        "merged_at": "2026-11-27T17:34:43Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-sync-kit/pull/1",
+      "number": 1,
+      "title": "feat: 仓库内自带插件副本 0.10.25，并加逐文件哈希闸",
+      "state": "merged",
+      "updated_at": "2026-11-27T17:31:06Z",
+      "pull_request": {
+        "merged_at": "2026-11-27T17:30:41Z"
+      }
+    },
+    {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/398",
       "number": 398,
       "title": "docs(reports): daily-brief 11-27 晚报节（20:00 触发失败，21:34 补跑）——七页未提交、派工核对、阻塞与 owner 决策【绿】",
       "state": "open",
-      "updated_at": "2026-11-27T13:57:31Z",
+      "updated_at": "2026-11-28T09:17:24Z",
       "pull_request": {
         "merged_at": null
       }
