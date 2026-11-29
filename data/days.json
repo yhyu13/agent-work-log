@@ -446,5 +446,54 @@
         "evidence": "只读 sqlite 的 lessons 表状态，无写入；15 条均为 candidate，文件修改时间未变。"
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "window": "2026-11-29 00:00 → 2026-11-29 23:30（上海时间）",
+    "summary": "定时任务在上海时间 23:30 执行：按 author:yhyu13 重新抓取当天公开 PR，命中 31 条（28 条已合并、3 条未合并），覆盖 5 个仓库。PullYourselfUpApp 21 条全部合并，主要是补齐 11-27、11-28 的补录节和 11-29 的早报、中报、晚报与各角色本人节，另外收口 375 px 视口看板横向溢出、CURR 空样本口径、营销宣传句与测试闸门。yhyu13.github.io 4 条全部合并，发布 11-28 的 8 个 deck、删掉本批重复的 Huberman 条目，并上线一页式个人 profile PDF。yhstack 4 条里合并 2 条（常驻执行方法、安装顺序改为先 vault 后 yhstack），另有 2 条仍开着。AgentSkillsVault 合并 1 条（新增 ink-studio-pixel-3d，tier0）。ailiaixue/pbl 有 1 条仍开着（登录成功后补写 LearningEvent）。prs_raw.json 合并后共 424 条。记忆库今天没有写入，15 条仍是候选、没有批准。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "定时任务执行每日公开日志：确认上海日期为 2026-11-29，PR 窗口取 2026-11-28T16:00:00Z 至 2026-11-29T15:59:59Z（正好覆盖上海时间当天），抓取 31 条 PR 并按链接合并进 data/prs_raw.json；只提交本仓库已跟踪的公开文件，不提交 .github/workflows，不强推。",
+        "status": "只发布脱敏投影；没有批准记忆库经验，没有新建 MCP 或 skill。",
+        "evidence": "gh api search/issues 返回 total 31、incomplete_results 为 false；python -I scripts/build_public.py 重新生成 data/latest.json、data/memory-public.sqlite 与 index.html。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "#398、#401、#402、#404、#408、#409、#410、#418、#420、#421、#425、#427、#429、#430、#433、#437、#438、#439、#441、#443、#444 共 21 条全部合并：补齐 11-27 与 11-28 的补录节，以及 11-29 的早报、中报、晚报和各角色本人节；#421 修 375 px 视口下看板横向溢出；#401 把 CURR 空样本改为「样本不足」；#402、#404 删掉不可实测的宣传句并把检测闸进 npm test；#420 让文案套件只豁免条款页免责句；#444 补三问落库的正反用例。",
+        "status": "只记录公开元数据，不写 issue 正文。",
+        "evidence": "搜索结果 state 为 merged，pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "yhyu13/yhyu13.github.io",
+        "work": "#49 发布 11-28 的 8 个 deck 与 3 条积压记录；#50 删掉本批重复的 2 条 Huberman 条目；#51 设计一页式个人 profile 下载；#52 发布该 profile PDF。4 条全部合并。",
+        "status": "只记录公开元数据，不写 issue 正文。",
+        "evidence": "搜索结果 state 为 merged，pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "yhyu13/yhstack",
+        "work": "#2 增加常驻执行方法与安装提示、#3 把安装顺序改为先 vault 后 yhstack，两条已合并；#1（评审 27 个 skill 并给分层建议）与 #4（契约修复与安装闭环，带独立验证）仍开着。4 条中 2 条合并。",
+        "status": "未合并条目按 open 记录，不当作已完成。",
+        "evidence": "#1、#4 的 state 为 open，pull_request.merged_at 为空。"
+      },
+      {
+        "repo": "yhyu13/AgentSkillsVault",
+        "work": "#63 已合并，新增 ink-studio-pixel-3d skill（tier0，容量 10.0）。",
+        "status": "只记录公开元数据，不写 issue 正文。",
+        "evidence": "state 为 merged，pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "ailiaixue/pbl",
+        "work": "#312 仍开着：登录成功后补写 LearningEvent（Refs #311）。",
+        "status": "未合并，按 open 记录。",
+        "evidence": "state 为 open，pull_request.merged_at 为空。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "memory.sqlite 今天没有写入，仍是 15 条候选经验；没有批准，也没有新增。",
+        "status": "没有批准任何经验，没有新建 MCP 或 skill。",
+        "evidence": "lessons 表 15 条，status 全部为 candidate；数据库文件修改时间停在 2026-11-14。"
+      }
+    ]
   }
 ]
