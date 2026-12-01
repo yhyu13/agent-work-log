@@ -495,5 +495,79 @@
         "evidence": "lessons 表 15 条，status 全部为 candidate；数据库文件修改时间停在 2026-11-14。"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "window": "2026-11-30 00:00 → 2026-11-30 23:30（上海时间）",
+    "summary": "定时任务在上海时间 23:30 执行，用公开检索抓当天 author:yhyu13 的 PR：15 条，其中 13 条已合入、1 条仍开放、1 条关闭但未合入，分布在 4 个仓库。PullYourselfUpApp 占 12 条，主线是把 dev-sync 从「分叉后打 warning 再静默退出」改成「分叉就调脚本合并、冲突就失败」，并把五条判据落成常驻回归；文档侧补了当天早报、中报、周报、晚报与本人节。yhstack 把方法第 19 节改写成「每种能力住在哪里、路径怎么解析」，YuHang_AI_Repo_Vault 的 kb 解析器改为先读环境变量，pbl 的登录埋点 PR 仍开放。这些是本人名下当天公开更新的全集，不是本任务单独产生。记忆库今天新增 1 条候选经验（M-0016，第 16 条候选），全部仍是候选，没有批准。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海时间执行每日提交：确认当天日期为 2026-11-30，用公开检索刷新 author:yhyu13 落在这一天的 PR，按链接合并进 prs_raw.json（同一条 PR 只保留最近一次更新，所以只出现在最近更新的那天），重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html；只提交本仓已跟踪的公开文件，未改工作流文件。",
+        "status": "只发布脱敏投影；没有批准记忆库经验，没有新建 MCP 或 skill。",
+        "evidence": "公开检索 total_count 15、返回 15 条、incomplete_results 为 false；构建脚本退出 0。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "#447 把 PR 链接词默认改为 Closes、合入即自动关单；#450 让 dev-sync 在分叉时改调 deploy 脚本、不再静默退出；#458 把 git 分支文档对齐到现状；#459 修 sync-dev.sh 在 dev 已包含 main 时报告没发生的同步，并给独立提交计数去掉合并提交；#460 把五条判据落成常驻回归，含修复前副本与写反副本的对照；#462 把 c2 的失败归因拆成三个子事实；#449、#463 补 journey 的当天节与合入回填；#456 写周报节，本周 46 个合入、周末三件准点 2/3；#457 写早报与中报节，记录 07:00 三次运行都在配额上失败；#465 写晚报节与 Cindy 本人节，今日合入 8 条；#453 把 e3-quiz 判卷从调第二个模型改成可复现关键词规则，关闭但未合入。",
+        "status": "11 条已合入；#453 关闭未合入，作者列出的未完成验收项仍挂在 issue 上。",
+        "evidence": "逐条 state 与 pull_request.merged_at 取自公开检索结果。"
+      },
+      {
+        "repo": "yhyu13/yhstack",
+        "work": "#7 重写方法第 19 节：列出每种能力住在哪个仓库或宿主目录、用哪个环境变量解析成路径、解析不到时怎么办；把外部能力和包内 27 个 skill 分开写，并在安装说明里补一条按能力接线的步骤。",
+        "status": "已合入。",
+        "evidence": "state 为 merged，pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "yhyu13/YuHang_AI_Repo_Vault",
+        "work": "#1 修 kb 工具链：路径解析改为先读 KB_<ROLE> 再回落默认位置；孤儿检测改看本地 reflog；前提检查独立成一块并重新装进三处全局文件；补文档。",
+        "status": "已合入；kb review 路径仍未端到端验证，作者在正文里注明了这一点。",
+        "evidence": "state 为 merged，pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "ailiaixue/pbl",
+        "work": "#312 在活路由登录成功后补写 LearningEvent，让教师登录分母不再缺失；埋点内部吞错，不影响登录。",
+        "status": "仍开放，未合入。",
+        "evidence": "state 为 open，pull_request.merged_at 为空。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "今天新增 1 条候选经验（M-0016）；本次任务对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted。",
+        "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "window": "2026-12-01 00:00 → 2026-12-01 23:30（上海时间）",
+    "summary": "定时任务在上海时间 23:30 执行，用公开检索抓当天 author:yhyu13 的 PR：7 条，其中 6 条已合入、1 条仍开放，分布在 2 个仓库。PullYourselfUpApp 占 6 条，全部是 docs(reports)：先把三份报告固定成 8 节、给每个 AI 补当日 push 列，再按新格式依次出早报、中报、晚报，另补 Cindy 本人节、营销本人节、CEO 助手本人页骨架，并把经理页补上 11-30 与 12-01 两日节。YuHang_AI_Repo_Vault 的 1 条仍开放，改的是 vault 工具把 gh 输出按 UTF-8 解码、外部路径改从 machine.json 解析。本仓这一次还补发了上一轮没提交成功的 11-30 记录。这些是本人名下当天公开更新的全集，不是本任务单独产生。记忆库今天没有新增，16 条仍是候选，没有批准。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海时间执行每日记录：确认当天日期为 2026-12-01，用公开检索刷新 author:yhyu13 落在这一天（2026-11-30T16:00:00Z 至 2026-12-01T15:59:59Z）的 PR，按链接合并进 prs_raw.json，只保留链接、编号、标题、状态、更新时间、合入时间六个字段；同一条 PR 只保留最近一次更新，因此只出现在最近更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。只提交本仓已跟踪的公开文件。上一轮 2026-11-30 的记录当时已生成但没提交，这次一并发布。",
+        "status": "只发布脱敏投影；没有批准记忆库经验，没有新建 MCP 或 skill，没有改工作流文件。",
+        "evidence": "公开检索 total_count 7、返回 7 条、incomplete_results 为 false；合并后 prs_raw.json 从 438 条增至 445 条；构建脚本退出 0。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "#466 把三份报告固定成 8 节，并给每个 AI 补当日 push 列；#467 按新格式出 2026-12-01 早报首期；#468 补中报节；#473 补晚报节与 Cindy 本人节；#470 写 CEO 助手本人页骨架，并给经理页补 11-30、12-01 两日节；#472 给营销补 2026-12-01 本人节，记录当天无产出、未派工。",
+        "status": "6 条全部合入；报告里记的收集链仍为 0/7。",
+        "evidence": "逐条 state 为 closed、pull_request.merged_at 非空，取自公开检索结果。"
+      },
+      {
+        "repo": "yhyu13/YuHang_AI_Repo_Vault",
+        "work": "#2 修 vault 工具：把 gh 命令的输出按 UTF-8 解码，外部路径改为从 machine.json 解析。",
+        "status": "仍开放，未合入。",
+        "evidence": "state 为 open，pull_request.merged_at 为空。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "今天没有新增经验；本次任务对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted。",
+        "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
+      }
+    ]
   }
 ]

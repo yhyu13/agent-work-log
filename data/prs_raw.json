@@ -1,5 +1,5 @@
 {
-  "total_count": 424,
+  "total_count": 445,
   "incomplete_results": false,
   "items": [
     {
@@ -4197,7 +4197,7 @@
       "number": 312,
       "title": "fix(auth): 登录成功补 LearningEvent (Refs #311)",
       "state": "open",
-      "updated_at": "2026-11-29T02:23:35Z",
+      "updated_at": "2026-11-30T04:55:45Z",
       "pull_request": {
         "merged_at": null
       }
@@ -4240,6 +4240,216 @@
       "updated_at": "2026-11-28T18:25:45Z",
       "pull_request": {
         "merged_at": "2026-11-28T18:25:45Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/472",
+      "number": 472,
+      "title": "docs(reports): 营销补 2026-12-01 本人节（今日无产出，未派工）【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-01T14:37:54Z",
+      "pull_request": {
+        "merged_at": "2026-12-01T14:37:54Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/470",
+      "number": 470,
+      "title": "docs(reports): CEO助手本人页骨架（#445）+ 经理页补 11-30 / 12-01 两日节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-01T14:31:56Z",
+      "pull_request": {
+        "merged_at": "2026-12-01T14:28:45Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/473",
+      "number": 473,
+      "title": "docs(reports): 2026-12-01 晚报节 + Cindy 本人节——三条文档合入、#470/#472 待正式审批、收集链 0/7【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-01T12:06:37Z",
+      "pull_request": {
+        "merged_at": "2026-12-01T12:06:36Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/468",
+      "number": 468,
+      "title": "docs(reports): 2026-12-01 中报节——今日两条文档合入、#445 无产出、收集链 0/7【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-01T05:06:14Z",
+      "pull_request": {
+        "merged_at": "2026-12-01T05:06:13Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/467",
+      "number": 467,
+      "title": "docs(reports): 2026-12-01 早报节——新固定格式首期（8 节 + push 列）【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-01T00:05:32Z",
+      "pull_request": {
+        "merged_at": "2026-12-01T00:05:32Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/466",
+      "number": 466,
+      "title": "docs(reports): 固定报告格式（8 节 + 每个 AI 的今日 push）——owner 2026-12-01 定，三报固化【绿】",
+      "state": "closed",
+      "updated_at": "2026-11-30T16:37:49Z",
+      "pull_request": {
+        "merged_at": "2026-11-30T16:37:48Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/2",
+      "number": 2,
+      "title": "fix(vault): decode gh output as UTF-8 and resolve external paths from machine.json",
+      "state": "open",
+      "updated_at": "2026-11-30T16:26:26Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/465",
+      "number": 465,
+      "title": "docs(reports): 2026-11-30 晚报节 + Cindy 本人节——八条合入、收集链 1/7、两问待 owner【绿】",
+      "state": "closed",
+      "updated_at": "2026-11-30T12:11:53Z",
+      "pull_request": {
+        "merged_at": "2026-11-30T12:11:52Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/463",
+      "number": 463,
+      "title": "docs(journey): 2026-11-30 当天节——dev-sync 五件收口【绿】",
+      "state": "closed",
+      "updated_at": "2026-11-30T11:26:27Z",
+      "pull_request": {
+        "merged_at": "2026-11-30T11:26:27Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/462",
+      "number": 462,
+      "title": "test(deploy): c2 的失败补上归因（三个子事实分开断言）【绿】",
+      "state": "closed",
+      "updated_at": "2026-11-30T11:23:07Z",
+      "pull_request": {
+        "merged_at": "2026-11-30T11:23:07Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/460",
+      "number": 460,
+      "title": "test(deploy): sync-dev.sh 五条判据落成常驻回归 + 修复前副本对照【绿】",
+      "state": "closed",
+      "updated_at": "2026-11-30T11:18:04Z",
+      "pull_request": {
+        "merged_at": "2026-11-30T11:18:04Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/459",
+      "number": 459,
+      "title": "fix(deploy): sync-dev.sh 不再报告没发生的同步 + 独立提交计数去合并提交【黄】",
+      "state": "closed",
+      "updated_at": "2026-11-30T11:11:25Z",
+      "pull_request": {
+        "merged_at": "2026-11-30T11:11:24Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/458",
+      "number": 458,
+      "title": "docs(git): dev-sync 现状改为「分叉时调 sync-dev.sh」【绿】",
+      "state": "closed",
+      "updated_at": "2026-11-30T11:06:18Z",
+      "pull_request": {
+        "merged_at": "2026-11-30T11:06:17Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/450",
+      "number": 450,
+      "title": "fix(ci): 分叉时改调 deploy/sync-dev.sh，别再静默 exit 0（Refs #369）【黄】",
+      "state": "closed",
+      "updated_at": "2026-11-30T11:01:46Z",
+      "pull_request": {
+        "merged_at": "2026-11-30T11:01:46Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/457",
+      "number": 457,
+      "title": "docs(reports): 2026-11-30 早报 + 中报节（收集链 0/7、07:00 三次配额失败）【绿】",
+      "state": "closed",
+      "updated_at": "2026-11-30T10:59:01Z",
+      "pull_request": {
+        "merged_at": "2026-11-30T10:59:01Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/456",
+      "number": 456,
+      "title": "docs(reports): 2026-11-30 周报节——本周 46 个合入、周末 2/3、两问待 owner【绿】",
+      "state": "closed",
+      "updated_at": "2026-11-30T10:56:10Z",
+      "pull_request": {
+        "merged_at": "2026-11-30T10:56:20Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/453",
+      "number": 453,
+      "title": "fix(test): e3-quiz 判卷去掉 LLM，改可复现关键词规则 + 正反用例（Refs #339）【黄】",
+      "state": "closed",
+      "updated_at": "2026-11-29T19:59:47Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/1",
+      "number": 1,
+      "title": "fix(kb): resolvers read env first, and stop contradicting the skills policy",
+      "state": "closed",
+      "updated_at": "2026-11-29T17:21:59Z",
+      "pull_request": {
+        "merged_at": "2026-11-29T17:21:59Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/449",
+      "number": 449,
+      "title": "docs(journey): 回填 PR #447 合入 SHA 与 #446 自动关闭实测【绿】",
+      "state": "closed",
+      "updated_at": "2026-11-29T16:42:11Z",
+      "pull_request": {
+        "merged_at": "2026-11-29T16:36:49Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/yhstack/pull/7",
+      "number": 7,
+      "title": "feat(method): section 19 says where each capability lives and how to resolve it",
+      "state": "closed",
+      "updated_at": "2026-11-29T16:36:40Z",
+      "pull_request": {
+        "merged_at": "2026-11-29T16:36:40Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/447",
+      "number": 447,
+      "title": "fix(pr-link): PR 链接词默认 Closes——自报类 issue 合入即自动关单【绿】",
+      "state": "closed",
+      "updated_at": "2026-11-29T16:28:52Z",
+      "pull_request": {
+        "merged_at": "2026-11-29T16:28:52Z"
       }
     }
   ],
