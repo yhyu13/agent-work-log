@@ -569,5 +569,42 @@
         "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "window": "2026-12-02 00:00 → 2026-12-02 23:30（上海时间）",
+    "summary": "按时在上海时间 23:30 执行。公开检索 author:yhyu13 的 PR，最近一次更新落在当天窗口（2026-12-01T16:00:00Z 到 2026-12-02T15:59:59Z）的共 17 条：10 条已合入、7 条仍开放，分布在 3 个仓库。PullYourselfUpApp 占 13 条，当天主线是把测试与门禁落到主干：L4 专家团与管家红测试接入 npm test（#480）、E3 方案 B 配置钉死与语料一致率评估器（#482）、L3 夜间 DOM 断言接入 render-gate（#484）、无密钥时 /api/chat 门禁顺位回归锁（#486）；夜班把 L3 七天循环与裁定写成产品文档（#478）；报告页当天出早、中、晚三份（#491 仍开放，#492 与 #495 已合入），另有 CEO 本人页补 12-01 内容（#479）、证据去机器路径（#487）、测试 AI 补 12-02 当日节（#489）、UI UX AI 补三日节（#475），以及仍在开放的 wpSD 校准脚本与单测（#481）。ailiaixue/pbl 有 2 条开放的文档 PR：本地 Docker 双栈与真实数据同步流程（#316）、现有数据只读回放的 PRD 与 M0 决定（#317）。YuHang_AI_Repo_Vault 合入 2 条：vault 工具的 UTF-8 解码修复（#2）与 macOS 支持（#3）。这些 PR 是你名下的公开更新，不是本任务单独产生的；记忆库本轮只读，16 条经验仍是候选，没有批准任何一条。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海日期 2026-12-02 执行每日记录：用公开检索确认 author:yhyu13 且当天有更新的 PR，再逐条读取公开 PR 详情补齐标题，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只保留最近一次更新，因此只出现在最近更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html，只提交本仓已跟踪的公开文件。",
+        "status": "只发布脱敏投影；没有批准记忆库经验，没有新建 MCP 或 skill，没有改工作流文件。",
+        "evidence": "公开检索返回 22 条，其中 17 条落在当天窗口；合并后 prs_raw.json 由 445 条增至 461 条。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "#480 把 L4 专家团与管家红测试（T-L4-01 至 T-L4-15）落到主干并接入 npm test；#482 给 E3 方案 B 做配置钉死测试与 17 条语料的 20 次一致率评估器；#484 让 L3 夜间 DOM 断言接入 render-gate 并与 sim-7day B2 对齐；#486 补无密钥时 /api/chat 门禁顺位的回归锁；#478 夜班收口，把 L3 七天循环、010 B6、U1 裁定写成产品文档；#479 补 CEO 本人页 12-01 的四列监督记录与当日节；#487 把 CEO 页证据里的机器路径去掉并改引用；#489 由测试 AI 补 12-02 当日节；#475 由 UI UX AI 补 11-30 至 12-02 三日节并复核 #487；#492 与 #495 归档当天中报与晚报，#491 是早报且仍开放；#481 是 wpSD 校准脚本与单测，仍开放。",
+        "status": "13 条中 8 条已合入，5 条仍开放。",
+        "evidence": "逐条取自公开 PR 详情：合入的 state 为 closed 且 merged_at 非空，开放的 state 为 open。"
+      },
+      {
+        "repo": "ailiaixue/pbl",
+        "work": "#316 写本地 Docker 双栈与真实数据同步流程；#317 写现有数据只读回放的 PRD、规格与 M0 决定。",
+        "status": "2 条都仍开放，未合入。",
+        "evidence": "state 为 open，merged_at 为空。"
+      },
+      {
+        "repo": "yhyu13/YuHang_AI_Repo_Vault",
+        "work": "#2 修 vault 工具：gh 命令输出按 UTF-8 解码，外部路径改为从 machine.json 解析；#3 补 macOS 支持：Homebrew 安装 PowerShell 7、launchd 定时器、zshrc 环境变量。",
+        "status": "2 条都已合入。",
+        "evidence": "state 为 closed，merged_at 非空。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "今天没有新增经验；本次任务对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted。",
+        "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
+      }
+    ]
   }
 ]
