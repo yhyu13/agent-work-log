@@ -1,5 +1,5 @@
 {
-  "total_count": 461,
+  "total_count": 489,
   "incomplete_results": false,
   "items": [
     {
@@ -4610,6 +4610,286 @@
       "updated_at": "2026-12-01T16:43:52Z",
       "pull_request": {
         "merged_at": "2026-12-01T16:43:52Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/621",
+      "number": 621,
+      "title": "docs(spec): N11 闭合 + 锚点/计数按 a71a404e 重写【绿】",
+      "state": "open",
+      "updated_at": "2026-12-11T14:30:49Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/617",
+      "number": 617,
+      "title": "ci(render-gate): 元负控步骤——强制 SKIP 时负控必须判红【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T08:43:18Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/13",
+      "number": 13,
+      "title": "fix(kb): report invalid agent roots and env drift as issues, localize watch task parser",
+      "state": "closed",
+      "updated_at": "2026-12-11T10:40:38Z",
+      "pull_request": {
+        "merged_at": "2026-12-11T10:40:38Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/12",
+      "number": 12,
+      "title": "feat(kb): resolve agent doc roots from per-machine config",
+      "state": "closed",
+      "updated_at": "2026-12-11T05:31:06Z",
+      "pull_request": {
+        "merged_at": "2026-12-11T05:31:06Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/612",
+      "number": 612,
+      "title": "test(l3-dom): 400ms sleep to real network-write wait, plus a 500 negative control【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T03:58:40Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/609",
+      "number": 609,
+      "title": "docs(agents/testing): T-8 bash environment label for shell-dependent assertions【绿】",
+      "state": "open",
+      "updated_at": "2026-12-11T03:11:22Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/608",
+      "number": 608,
+      "title": "fix(deploy): 生产站点片段在边缘拒掉 /api/version（【黄】）",
+      "state": "open",
+      "updated_at": "2026-12-11T01:57:59Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/606",
+      "number": 606,
+      "title": "fix(setup): /etc/cron.d/pullup-reports 收成单一写者 + 安装文案同源派生 + CI 判据【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T01:26:53Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/604",
+      "number": 604,
+      "title": "fix(gate): PR 模式基线改用 pull_request.base.sha；操作数不可解析即判红（原先两条臂恒跳过）【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T10:31:33Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/601",
+      "number": 601,
+      "title": "test(today): 页面按被检仓解析 + 原型夹具入库 + 失效守卫【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T12:12:08Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/597",
+      "number": 597,
+      "title": "ci(pr-grade): CI 判定三态化（pending 不再算红）+ 同头旧红行留痕 + 标题标记不得低于机判【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T09:44:44Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/594",
+      "number": 594,
+      "title": "test(gates): 给 judgeLine 的同行优先级补夹具【黄】",
+      "state": "closed",
+      "updated_at": "2026-12-11T12:01:42Z",
+      "pull_request": {
+        "merged_at": "2026-12-11T12:01:42Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/592",
+      "number": 592,
+      "title": "docs(U-2): 判据口径先于闸门 — ui.md 改按声明计数 + index.html 自陈同步【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T10:28:27Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/590",
+      "number": 590,
+      "title": "fix(ci-guard): workflow 匹配加 token 边界并跳过注释, 名册缺文件改记 checked=K/N 并判红【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T10:11:00Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/587",
+      "number": 587,
+      "title": "fix(board): created_at 脏值不再算成今天；cnDateOf 严格入口 + unknown 桶【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T12:54:54Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/584",
+      "number": 584,
+      "title": "fix(setup): 汇报链 cron 单一 writer + 名字可区分【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T05:24:45Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/582",
+      "number": 582,
+      "title": "ci(git-gate): 接上 deploy/pre-merge-check.sh，$1/$2 传 40 位 sha 而非 HEAD【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T10:00:08Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/580",
+      "number": 580,
+      "title": "chore(reports): 每环输出追加进 server/data 持久日志，失败尾部 3 行改 20 行【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T12:45:40Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/578",
+      "number": 578,
+      "title": "fix(journey-keeper): 插入点留在日志区内，并修 region 偏移双重相加（#571 根因）【黄】",
+      "state": "closed",
+      "updated_at": "2026-12-11T12:13:03Z",
+      "pull_request": {
+        "merged_at": "2026-12-11T12:13:03Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/575",
+      "number": 575,
+      "title": "feat(reports): 对齐页加新鲜度计数与未同步日节标记（字节中立）【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T12:14:38Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/570",
+      "number": 570,
+      "title": "fix(leak): 生成物白名单去模型标识 + 扫描器负控（Closes #569）【黄】",
+      "state": "open",
+      "updated_at": "2026-12-10T21:31:34Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/567",
+      "number": 567,
+      "title": "fix(interview): 发布改 tmp+rename + verify 只读化（实测裸写 1,829 次空读）【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T03:15:28Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/565",
+      "number": 565,
+      "title": "fix(sms): SMS_MODE=mock 需显式 PULLUP_ALLOW_MOCK_SMS + 手册同批改【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T06:02:55Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/563",
+      "number": 563,
+      "title": "feat(version): /api/version 启动戳与磁盘戳分离 + 部署核收锚【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T11:26:38Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/558",
+      "number": 558,
+      "title": "test: 部署核收探针与回环负控夹具【黄】",
+      "state": "open",
+      "updated_at": "2026-12-11T15:03:38Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/556",
+      "number": 556,
+      "title": "docs(reports): CEO助手AI 补 12-10 本人节【绿】",
+      "state": "open",
+      "updated_at": "2026-12-10T19:07:22Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/553",
+      "number": 553,
+      "title": "docs(reports): UI UX AI 补 12-09 / 12-10 本人节【绿】",
+      "state": "open",
+      "updated_at": "2026-12-11T07:33:23Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/ailiaixue/pbl/pull/325",
+      "number": 325,
+      "title": "fix(upload): 移动端与扫码 WebView 文件选择器兼容修复 (Refs #324)",
+      "state": "closed",
+      "updated_at": "2026-12-11T02:05:10Z",
+      "pull_request": {
+        "merged_at": "2026-12-11T02:05:08Z"
       }
     }
   ],

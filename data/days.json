@@ -606,5 +606,42 @@
         "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "window": "2026-12-11 00:00 → 2026-12-11 23:30（上海时间）",
+    "summary": "定时任务在上海时间 23:30 执行，当天无任务内更新（除本次定时收口外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 28 条：5 条已合入、23 条仍开放，分布在 3 个仓库。PullYourselfUpApp 25 条，主要涉及部署核收、CI 与测试闸门、汇报看板和安装运行保护，其中 #578、#594 已合入，其余 23 条开放；YuHang_AI_Repo_Vault 的 #12、#13 已合入，分别处理按机器配置解析文档根目录，以及无效根目录、环境漂移报告和 watch 任务解析器本地化；ailiaixue/pbl 的 #325 已合入，修复移动端与扫码 WebView 文件选择器兼容。28 条都是快照首次收录，prs_raw.json 从 461 增至 489。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。days.json 此前止于 2026-12-02；本轮按指令只记录 2026-12-11，不补写 2026-12-03 至 2026-12-10。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海日期 2026-12-11 执行每日记录：公开检索 author:yhyu13 且 updated 落在 2026-12-10T16:00:00Z 至 2026-12-11T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+        "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+        "evidence": "公开检索 total_count、返回条数与窗口内条数均为 28，incomplete_results 为 false；28 条全部新增，合并后快照共 489 条。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "#578 修复日志区插入点与 region 偏移双重相加，#594 给 judgeLine 同行优先级补夹具，两条已合入。其余 23 条开放，标题所示工作包括部署核收（#558、#563、#608）、CI 与测试闸门（#570、#582、#590、#592、#597、#601、#604、#609、#612、#617）、汇报与看板（#553、#556、#575、#580、#587）、安装与运行保护（#565、#567、#584、#606），另有 #621 的规格闭合。",
+        "status": "25 条中 2 条已合入、23 条仍开放；开放条目不当作已完成。",
+        "evidence": "公开搜索结果的 html_url、state、updated_at 与 pull_request.merged_at；不写入 issue 正文。"
+      },
+      {
+        "repo": "yhyu13/YuHang_AI_Repo_Vault",
+        "work": "#12 按每机配置解析 agent 文档根目录；#13 把无效 agent 根目录与环境漂移报告为问题，并本地化 watch 任务解析器。",
+        "status": "2 条都已合入；只记录公开元数据，不改动该仓库。",
+        "evidence": "state 为 closed，pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "ailiaixue/pbl",
+        "work": "#325 修复移动端与扫码 WebView 的文件选择器兼容问题。",
+        "status": "已合入；只记录公开元数据，不改动该仓库。",
+        "evidence": "state 为 closed，pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+        "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后只有 candidate；数据库修改时间为 2026-11-30 19:00:35（上海时间）。"
+      }
+    ]
   }
 ]
