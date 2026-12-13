@@ -1,5 +1,5 @@
 {
-  "total_count": 489,
+  "total_count": 501,
   "incomplete_results": false,
   "items": [
     {
@@ -4626,10 +4626,10 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/617",
       "number": 617,
       "title": "ci(render-gate): 元负控步骤——强制 SKIP 时负控必须判红【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T08:43:18Z",
+      "state": "closed",
+      "updated_at": "2026-12-13T07:05:33Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-13T07:05:33Z"
       }
     },
     {
@@ -4686,10 +4686,10 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/606",
       "number": 606,
       "title": "fix(setup): /etc/cron.d/pullup-reports 收成单一写者 + 安装文案同源派生 + CI 判据【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T01:26:53Z",
+      "state": "closed",
+      "updated_at": "2026-12-13T07:10:50Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-13T07:10:50Z"
       }
     },
     {
@@ -4716,10 +4716,10 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/597",
       "number": 597,
       "title": "ci(pr-grade): CI 判定三态化（pending 不再算红）+ 同头旧红行留痕 + 标题标记不得低于机判【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T09:44:44Z",
+      "state": "closed",
+      "updated_at": "2026-12-13T10:09:01Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-13T10:09:01Z"
       }
     },
     {
@@ -4736,60 +4736,60 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/592",
       "number": 592,
       "title": "docs(U-2): 判据口径先于闸门 — ui.md 改按声明计数 + index.html 自陈同步【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T10:28:27Z",
+      "state": "closed",
+      "updated_at": "2026-12-12T22:02:28Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-12T22:02:28Z"
       }
     },
     {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/590",
       "number": 590,
       "title": "fix(ci-guard): workflow 匹配加 token 边界并跳过注释, 名册缺文件改记 checked=K/N 并判红【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T10:11:00Z",
+      "state": "closed",
+      "updated_at": "2026-12-12T23:07:15Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-12T23:07:14Z"
       }
     },
     {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/587",
       "number": 587,
       "title": "fix(board): created_at 脏值不再算成今天；cnDateOf 严格入口 + unknown 桶【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T12:54:54Z",
+      "state": "closed",
+      "updated_at": "2026-12-13T02:06:19Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-13T02:06:19Z"
       }
     },
     {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/584",
       "number": 584,
       "title": "fix(setup): 汇报链 cron 单一 writer + 名字可区分【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T05:24:45Z",
+      "state": "closed",
+      "updated_at": "2026-12-13T07:22:00Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-13T07:21:59Z"
       }
     },
     {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/582",
       "number": 582,
       "title": "ci(git-gate): 接上 deploy/pre-merge-check.sh，$1/$2 传 40 位 sha 而非 HEAD【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T10:00:08Z",
+      "state": "closed",
+      "updated_at": "2026-12-12T18:03:02Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-12T18:03:02Z"
       }
     },
     {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/580",
       "number": 580,
       "title": "chore(reports): 每环输出追加进 server/data 持久日志，失败尾部 3 行改 20 行【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T12:45:40Z",
+      "state": "closed",
+      "updated_at": "2026-12-13T03:05:22Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-13T03:05:32Z"
       }
     },
     {
@@ -4806,20 +4806,20 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/575",
       "number": 575,
       "title": "feat(reports): 对齐页加新鲜度计数与未同步日节标记（字节中立）【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T12:14:38Z",
+      "state": "closed",
+      "updated_at": "2026-12-13T09:06:28Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-13T09:06:28Z"
       }
     },
     {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/570",
       "number": 570,
       "title": "fix(leak): 生成物白名单去模型标识 + 扫描器负控（Closes #569）【黄】",
-      "state": "open",
-      "updated_at": "2026-12-10T21:31:34Z",
+      "state": "closed",
+      "updated_at": "2026-12-13T08:08:53Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-13T08:08:53Z"
       }
     },
     {
@@ -4836,30 +4836,30 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/565",
       "number": 565,
       "title": "fix(sms): SMS_MODE=mock 需显式 PULLUP_ALLOW_MOCK_SMS + 手册同批改【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T06:02:55Z",
+      "state": "closed",
+      "updated_at": "2026-12-13T02:21:19Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-13T02:21:19Z"
       }
     },
     {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/563",
       "number": 563,
       "title": "feat(version): /api/version 启动戳与磁盘戳分离 + 部署核收锚【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T11:26:38Z",
+      "state": "closed",
+      "updated_at": "2026-12-13T11:12:18Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-13T11:12:18Z"
       }
     },
     {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/558",
       "number": 558,
       "title": "test: 部署核收探针与回环负控夹具【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T15:03:38Z",
+      "state": "closed",
+      "updated_at": "2026-12-12T21:03:16Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-12T21:03:16Z"
       }
     },
     {
@@ -4890,6 +4890,126 @@
       "updated_at": "2026-12-11T02:05:10Z",
       "pull_request": {
         "merged_at": "2026-12-11T02:05:08Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/658",
+      "number": 658,
+      "title": "docs(reports): 晚报 2026-12-13 20:00【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-13T12:27:53Z",
+      "pull_request": {
+        "merged_at": "2026-12-13T12:27:53Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/656",
+      "number": 656,
+      "title": "docs(reports): CEO助手AI 补 12-13 本人节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-13T13:07:34Z",
+      "pull_request": {
+        "merged_at": "2026-12-13T13:07:34Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/653",
+      "number": 653,
+      "title": "docs(product): 内容库空态完整路径【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-13T10:13:13Z",
+      "pull_request": {
+        "merged_at": "2026-12-13T08:06:00Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/651",
+      "number": 651,
+      "title": "docs(reports): 中报 2026-12-13 13:00【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-13T05:10:56Z",
+      "pull_request": {
+        "merged_at": "2026-12-13T05:10:56Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/649",
+      "number": 649,
+      "title": "docs(product): 内容库四态空态文案【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-13T06:04:26Z",
+      "pull_request": {
+        "merged_at": "2026-12-13T06:04:26Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/647",
+      "number": 647,
+      "title": "docs(reports): 早报 2026-12-13 07:00【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-13T00:59:35Z",
+      "pull_request": {
+        "merged_at": "2026-12-13T00:59:34Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/645",
+      "number": 645,
+      "title": "docs(reports): 产品AI 页日期归属自查与 11-28 加注【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-13T00:04:14Z",
+      "pull_request": {
+        "merged_at": "2026-12-13T00:04:14Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/643",
+      "number": 643,
+      "title": "docs(reports): 产品AI 补 12-11/12-12 本人节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-12T21:10:04Z",
+      "pull_request": {
+        "merged_at": "2026-12-12T21:10:04Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/641",
+      "number": 641,
+      "title": "docs(reports): 营销AI 补 12-11 / 12-12 本人节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-12T18:32:12Z",
+      "pull_request": {
+        "merged_at": "2026-12-12T18:32:12Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/639",
+      "number": 639,
+      "title": "docs(reports): 12-12 第 4 条改为 done（#631 已合）【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-12T18:24:24Z",
+      "pull_request": {
+        "merged_at": "2026-12-12T18:24:24Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/628",
+      "number": 628,
+      "title": "feat(marketing): 海报 manifest v1 + 检查器三向负向（Closes #626）【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-12T16:03:26Z",
+      "pull_request": {
+        "merged_at": "2026-12-12T16:03:25Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/560",
+      "number": 560,
+      "title": "docs(reports): 产品AI 补 12-10 本人节 + 日夜反馈包入库【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-12T17:02:28Z",
+      "pull_request": {
+        "merged_at": "2026-12-12T17:02:28Z"
       }
     }
   ],
