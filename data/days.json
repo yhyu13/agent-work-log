@@ -711,5 +711,48 @@
         "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "window": "2026-12-15 00:00 → 2026-12-15 23:30（上海时间）",
+    "summary": "定时任务在上海时间 23:30 执行，当天无任务内更新（除本次定时收口外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 26 条：25 条已合入、1 条仍开放、0 条关闭未合入，分布在 4 个仓库（yhyu13/PullYourselfUpApp 20 条、yhyu13/dsh-agentos 4 条、yhyu13/YuHang_AI_Repo_Vault 1 条、ailiaixue/pbl 1 条）。其中 19 条为快照首次收录，7 条为既有条目更新；prs_raw.json 从 508 增至 527。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海日期 2026-12-15 执行每日记录：公开检索 author:yhyu13 且 updated 落在 2026-12-14T16:00:00Z 至 2026-12-15T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+        "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+        "evidence": "公开检索 total_count 与返回条数均为 26，incomplete_results 为 false；19 条新增、7 条既有条目更新，合并后快照共 527 条。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "20 条均已合入。#688 发布管家、夜间闭环与专家问诊；#670 接回 landing_view/signup 服务端遥测并归户设备事件；#608、#601、#567 分别处理生产站点版本接口、Today 页面测试与 Interview 发布保护；#519 补记旅程。其余 13 条为 12 月 14 至 15 日的早报、中报、晚报、周报及各角色本人页汇报更新。",
+        "status": "20 条全部已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 state 均为 closed，pull_request.merged_at 均非空。"
+      },
+      {
+        "repo": "yhyu13/dsh-agentos",
+        "work": "#2 增加已验证的 V1 工作台检查点与本地边界；#3 定义 V1 结果、研究依据与 Agentic Lifestyle 协议；#4 记录最终独立 R2 批准；#5 增加 AgentOS 竞争格局研究与 14 页决策演示。",
+        "status": "4 条全部已合入；只记录公开元数据，不改动该仓库。",
+        "evidence": "公开搜索结果的 state 均为 closed，pull_request.merged_at 均非空。"
+      },
+      {
+        "repo": "yhyu13/YuHang_AI_Repo_Vault",
+        "work": "#15 为镜像架命名，避免同名根目录相互覆盖。",
+        "status": "已合入；只记录公开元数据，不改动该仓库。",
+        "evidence": "state 为 closed，pull_request.merged_at 非空。"
+      },
+      {
+        "repo": "ailiaixue/pbl",
+        "work": "#331 接入火山录音文件识别极速版并切换平板语音输入，仍开放。",
+        "status": "开放条目不当作已完成；只记录公开元数据，不改动该仓库。",
+        "evidence": "state 为 open，pull_request.merged_at 为空。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+        "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（本机时区）。"
+      }
+    ]
   }
 ]

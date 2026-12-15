@@ -1,5 +1,5 @@
 {
-  "total_count": 508,
+  "total_count": 527,
   "incomplete_results": false,
   "items": [
     {
@@ -4676,10 +4676,10 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/608",
       "number": 608,
       "title": "fix(deploy): 生产站点片段在边缘拒掉 /api/version（【黄】）",
-      "state": "open",
-      "updated_at": "2026-12-11T01:57:59Z",
+      "state": "closed",
+      "updated_at": "2026-12-14T16:36:03Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-14T16:36:02Z"
       }
     },
     {
@@ -4706,10 +4706,10 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/601",
       "number": 601,
       "title": "test(today): 页面按被检仓解析 + 原型夹具入库 + 失效守卫【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T12:12:08Z",
+      "state": "closed",
+      "updated_at": "2026-12-14T17:15:03Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-14T17:15:03Z"
       }
     },
     {
@@ -4826,10 +4826,10 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/567",
       "number": 567,
       "title": "fix(interview): 发布改 tmp+rename + verify 只读化（实测裸写 1,829 次空读）【黄】",
-      "state": "open",
-      "updated_at": "2026-12-11T03:15:28Z",
+      "state": "closed",
+      "updated_at": "2026-12-14T16:57:09Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-14T16:57:08Z"
       }
     },
     {
@@ -5026,10 +5026,10 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/666",
       "number": 666,
       "title": "docs(reports): 晚报 2026-12-14 20:00【绿】",
-      "state": "open",
-      "updated_at": "2026-12-14T12:04:53Z",
+      "state": "closed",
+      "updated_at": "2026-12-15T01:32:47Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-15T01:32:47Z"
       }
     },
     {
@@ -5056,30 +5056,220 @@
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/664",
       "number": 664,
       "title": "docs(reports): 中报 2026-12-14 13:00【绿】",
-      "state": "open",
-      "updated_at": "2026-12-14T05:04:36Z",
+      "state": "closed",
+      "updated_at": "2026-12-15T01:25:03Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-15T01:25:03Z"
       }
     },
     {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/662",
       "number": 662,
       "title": "docs(reports): 周报 2026-12-14【绿】",
-      "state": "open",
-      "updated_at": "2026-12-13T23:33:55Z",
+      "state": "closed",
+      "updated_at": "2026-12-14T17:06:59Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-14T17:06:59Z"
       }
     },
     {
       "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/660",
       "number": 660,
       "title": "docs(reports): 早报 2026-12-14 07:00【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-14T17:22:58Z",
+      "pull_request": {
+        "merged_at": "2026-12-14T17:22:57Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/ailiaixue/pbl/pull/331",
+      "number": 331,
+      "title": "feat(asr): 接入火山录音文件识别极速版并切换平板语音输入",
       "state": "open",
-      "updated_at": "2026-12-13T23:04:07Z",
+      "updated_at": "2026-12-15T14:48:32Z",
       "pull_request": {
         "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/688",
+      "number": 688,
+      "title": "feat(l4): 发布管家、夜间闭环与专家问诊至主干【黄】",
+      "state": "closed",
+      "updated_at": "2026-12-15T14:44:32Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T14:44:32Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/685",
+      "number": 685,
+      "title": "docs(reports): 经理AI 补齐 12-14 / 12-15 本人节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T14:36:47Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T14:36:47Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/15",
+      "number": 15,
+      "title": "feat(kb): name a mirror shelf so same-named roots stop overwriting each other",
+      "state": "closed",
+      "updated_at": "2026-12-15T13:29:21Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T13:29:21Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-agentos/pull/5",
+      "number": 5,
+      "title": "docs(research): add AgentOS competitive landscape and 14-slide decision deck",
+      "state": "closed",
+      "updated_at": "2026-12-15T13:17:48Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T13:17:47Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/683",
+      "number": 683,
+      "title": "docs(reports): CEO助手AI 补 12-14 / 12-15 本人节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T13:03:29Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T13:03:29Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/682",
+      "number": 682,
+      "title": "docs(reports): UIUX 补齐 12-13/12-14/12-15 本人节与两态排期【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T12:52:49Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T12:52:49Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/681",
+      "number": 681,
+      "title": "docs(reports): 产品AI 补 12-13/12-14/12-15 本人节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T12:48:43Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T12:48:41Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/680",
+      "number": 680,
+      "title": "docs(reports): 全栈本人页补 12-14 / 12-15 days[]【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T12:33:02Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T12:33:02Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/679",
+      "number": 679,
+      "title": "docs(reports): 营销AI 补 12-13 / 12-14 / 12-15 本人节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T12:59:27Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T12:59:27Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/677",
+      "number": 677,
+      "title": "docs(reports): 测试AI 补 12-14 / 12-15 本人节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T12:43:02Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T12:41:55Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/674",
+      "number": 674,
+      "title": "docs(reports): 晚报 2026-12-15 20:00【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T12:38:18Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T12:38:18Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-agentos/pull/4",
+      "number": 4,
+      "title": "docs(spec003): record final independent R2 approval",
+      "state": "closed",
+      "updated_at": "2026-12-15T09:05:50Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T09:05:50Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-agentos/pull/3",
+      "number": 3,
+      "title": "docs(agentos): define V1 outcomes, research basis and Agentic Lifestyle protocols",
+      "state": "closed",
+      "updated_at": "2026-12-15T09:02:39Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T09:02:39Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/672",
+      "number": 672,
+      "title": "docs(reports): 中报 2026-12-15 13:00【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T12:25:23Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T12:25:16Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/670",
+      "number": 670,
+      "title": "feat(telemetry): landing_view/signup 接回服务端 + events 随设备数据归户【黄】",
+      "state": "closed",
+      "updated_at": "2026-12-15T01:47:25Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T01:47:25Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-agentos/pull/2",
+      "number": 2,
+      "title": "feat(agentos): add verified V1 workbench checkpoint and hardened local boundaries",
+      "state": "closed",
+      "updated_at": "2026-12-15T09:01:52Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T09:01:51Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/667",
+      "number": 667,
+      "title": "docs(reports): 早报 2026-12-15 07:00【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T01:19:56Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T01:19:56Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/519",
+      "number": 519,
+      "title": "docs(journey): 记录 12-06 早报补跑【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-14T16:44:24Z",
+      "pull_request": {
+        "merged_at": "2026-12-14T16:44:34Z"
       }
     }
   ],
