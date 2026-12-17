@@ -1,5 +1,5 @@
 {
-  "total_count": 540,
+  "total_count": 544,
   "incomplete_results": false,
   "items": [
     {
@@ -5401,6 +5401,46 @@
       "pull_request": {
         "merged_at": "2026-12-15T16:16:43Z"
       }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/706",
+      "number": 706,
+      "pull_request": {
+        "merged_at": "2026-12-17T12:09:39Z"
+      },
+      "state": "closed",
+      "title": "docs(reports): 晚报 2026-12-17 20:00 归档【绿】",
+      "updated_at": "2026-12-17T12:09:42Z"
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/704",
+      "number": 704,
+      "pull_request": {
+        "merged_at": "2026-12-17T05:06:28Z"
+      },
+      "state": "closed",
+      "title": "docs(reports): 中报 2026-12-17 13:00 归档【绿】",
+      "updated_at": "2026-12-17T05:06:30Z"
+    },
+    {
+      "html_url": "https://github.com/ailiaixue/pbl/pull/343",
+      "number": 343,
+      "pull_request": {
+        "merged_at": null
+      },
+      "state": "open",
+      "title": "feat(ui): unify mic icons and add New Year 2027 decor",
+      "updated_at": "2026-12-17T14:31:35Z"
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/702",
+      "number": 702,
+      "pull_request": {
+        "merged_at": "2026-12-16T23:07:09Z"
+      },
+      "state": "closed",
+      "title": "docs(reports): 早报 2026-12-17 07:00 归档【绿】",
+      "updated_at": "2026-12-16T23:07:12Z"
     }
   ],
   "search_type": "issues"
