@@ -1,5 +1,5 @@
 {
-  "total_count": 527,
+  "total_count": 540,
   "incomplete_results": false,
   "items": [
     {
@@ -5086,10 +5086,10 @@
       "html_url": "https://github.com/ailiaixue/pbl/pull/331",
       "number": 331,
       "title": "feat(asr): 接入火山录音文件识别极速版并切换平板语音输入",
-      "state": "open",
-      "updated_at": "2026-12-15T14:48:32Z",
+      "state": "closed",
+      "updated_at": "2026-12-15T16:06:52Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-15T16:06:51Z"
       }
     },
     {
@@ -5270,6 +5270,136 @@
       "updated_at": "2026-12-14T16:44:24Z",
       "pull_request": {
         "merged_at": "2026-12-14T16:44:34Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/70",
+      "number": 70,
+      "title": "feat(skills): add dsh-delegate skill (tier0, v1.1.0)",
+      "state": "closed",
+      "updated_at": "2026-12-16T14:01:38Z",
+      "pull_request": {
+        "merged_at": "2026-12-16T14:01:37Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/multi-agent-buddy-workflow/pull/2",
+      "number": 2,
+      "title": "chore(ci): upgrade GitHub Actions to v7【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-16T13:26:29Z",
+      "pull_request": {
+        "merged_at": "2026-12-16T13:26:27Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/700",
+      "number": 700,
+      "title": "docs(reports): 晚报 2026-12-16 20:00 归档【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-16T12:22:17Z",
+      "pull_request": {
+        "merged_at": "2026-12-16T12:22:14Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/ailiaixue/pbl/pull/338",
+      "number": 338,
+      "title": "docs(operations): 补充 SSH 公钥接入测试服 / 生产服 runbook",
+      "state": "closed",
+      "updated_at": "2026-12-16T10:33:21Z",
+      "pull_request": {
+        "merged_at": "2026-12-16T10:33:19Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/698",
+      "number": 698,
+      "title": "docs(reports): 中报 2026-12-16 13:00【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-16T05:09:16Z",
+      "pull_request": {
+        "merged_at": "2026-12-16T05:09:14Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/ailiaixue/pbl/pull/334",
+      "number": 334,
+      "title": "docs(skill): 沉淀单文件测试 Workbench skill (Refs #332)",
+      "state": "closed",
+      "updated_at": "2026-12-16T01:28:30Z",
+      "pull_request": {
+        "merged_at": "2026-12-16T01:28:29Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/69",
+      "number": 69,
+      "title": "feat(skills): add testing-workbench skill",
+      "state": "closed",
+      "updated_at": "2026-12-16T00:57:07Z",
+      "pull_request": {
+        "merged_at": "2026-12-16T00:57:06Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/696",
+      "number": 696,
+      "title": "feat(api): 新增鉴权只读端点 GET /api/admin/analytics 与 /api/admin/users 免 SSH 查数【黄】",
+      "state": "closed",
+      "updated_at": "2026-12-16T00:34:50Z",
+      "pull_request": {
+        "merged_at": "2026-12-16T00:33:21Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/695",
+      "number": 695,
+      "title": "fix(reports): 将 scripts/report.cjs 默认输出重定向至 server/data/reports/ 并隔离历史报告【黄】",
+      "state": "closed",
+      "updated_at": "2026-12-16T00:24:52Z",
+      "pull_request": {
+        "merged_at": "2026-12-16T00:24:50Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/692",
+      "number": 692,
+      "title": "docs(reports): 早报 2026-12-16 07:00【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T23:15:57Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T23:15:55Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/689",
+      "number": 689,
+      "title": "docs(reports): Cindy 补齐 12-14 / 12-15 本人节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-15T17:09:34Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T17:09:31Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/16",
+      "number": 16,
+      "title": "feat(profile): distill YuHang working profile and prompt block",
+      "state": "closed",
+      "updated_at": "2026-12-15T16:58:10Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T16:58:08Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/ailiaixue/pbl/pull/333",
+      "number": 333,
+      "title": "docs(asr): 补充语音 UX 评审截图与 MP3 样本",
+      "state": "closed",
+      "updated_at": "2026-12-15T16:16:44Z",
+      "pull_request": {
+        "merged_at": "2026-12-15T16:16:43Z"
       }
     }
   ],
