@@ -834,5 +834,42 @@
         "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "window": "2026-12-18 00:00 → 2026-12-18 23:30（上海时间）",
+    "summary": "定时任务在上海时间 23:30 执行，当天无任务内更新（除本次定时收口外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 22 条：9 条已合入、13 条仍开放、0 条关闭未合入，分布在 3 个仓库（yhyu13/PullYourselfUpApp 16 条、ailiaixue/pbl 5 条、yhyu13/YuHang_AI_Repo_Vault 1 条）。其中 21 条为快照首次收录，1 条为既有条目更新；prs_raw.json 从 544 增至 565。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海日期 2026-12-18 执行每日记录：公开检索 author:yhyu13 且 updated 落在 2026-12-17T16:00:00Z 至 2026-12-18T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+        "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+        "evidence": "公开检索 total_count 与返回条数均为 22，incomplete_results 为 false；21 条新增、1 条既有条目更新，合并后快照共 565 条。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "16 条 PR 在今天更新。#708、#716、#720、#721、#725、#731 共 6 条已合入，涉及早报、中报、角色汇报、发布说明与全栈本人页；#710、#712、#718、#719、#723、#727、#730、#733、#734、#737 共 10 条仍开放，涉及团队界面、写作规范、宣传片与原型文案、晚报、营销汇报、测试修复和发布回归检查单。",
+        "status": "6 条已合入、10 条仍开放；开放条目不当作已完成。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "已合入条目的 state 为 closed 且 pull_request.merged_at 非空；开放条目的 state 为 open 且 merged_at 为空。"
+      },
+      {
+        "repo": "ailiaixue/pbl",
+        "work": "5 条 PR 在今天更新。#344 稳定平板语音采集并补齐真机性能对比，#345 增加阻塞环节埋点与诊断，#347 收口 R5 部署与会话报告，3 条均已合入；#343 统一麦克风图标并加入 New Year 2027 装饰，今天再次更新后仍开放；#348 加固安全与性能并交付手册，也仍开放。",
+        "status": "3 条已合入、2 条仍开放；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "#343 是既有快照条目更新，其余 4 条为首次收录；合入状态按 pull_request.merged_at 是否为空判断。"
+      },
+      {
+        "repo": "yhyu13/YuHang_AI_Repo_Vault",
+        "work": "#17 登记 AI Team Workflow 与 Torchlight OpenLLMWiki 仓库，仍开放。",
+        "status": "开放条目不当作已完成；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 state 为 open，pull_request.merged_at 为空。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+        "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
+      }
+    ]
   }
 ]
