@@ -1,5 +1,5 @@
 {
-  "total_count": 565,
+  "total_count": 577,
   "incomplete_results": false,
   "items": [
     {
@@ -5467,7 +5467,7 @@
       "number": 727,
       "title": "docs(reports): 营销AI 补 12-16 / 12-17 / 12-18 本人节并订正「十秒」过期表述【绿】",
       "state": "open",
-      "updated_at": "2026-12-18T12:51:46Z",
+      "updated_at": "2026-12-19T05:20:17Z",
       "pull_request": {
         "merged_at": null
       }
@@ -5487,7 +5487,7 @@
       "number": 733,
       "title": "fix(test): admin-api 单测改用隔离库，连跑两次都退 0【黄】",
       "state": "open",
-      "updated_at": "2026-12-18T12:46:28Z",
+      "updated_at": "2026-12-19T05:06:48Z",
       "pull_request": {
         "merged_at": null
       }
@@ -5497,7 +5497,7 @@
       "number": 734,
       "title": "fix(test): pr-grade 用例在 WSL bash 下真跑通（相对路径 + WSLENV 转发）【绿】",
       "state": "open",
-      "updated_at": "2026-12-18T12:35:54Z",
+      "updated_at": "2026-12-19T05:01:52Z",
       "pull_request": {
         "merged_at": null
       }
@@ -5507,7 +5507,7 @@
       "number": 730,
       "title": "fix(test): sync-dev 用例在本机 Windows/WSL 下真跑通（相对 origin / 相对 bash 参数 / 清理重试）【绿】",
       "state": "open",
-      "updated_at": "2026-12-18T12:35:49Z",
+      "updated_at": "2026-12-19T05:01:47Z",
       "pull_request": {
         "merged_at": null
       }
@@ -5517,7 +5517,7 @@
       "number": 737,
       "title": "docs(testing): L4 发布回归检查单入库（只加该文件）【绿】",
       "state": "open",
-      "updated_at": "2026-12-18T12:35:16Z",
+      "updated_at": "2026-12-19T05:02:04Z",
       "pull_request": {
         "merged_at": null
       }
@@ -5547,7 +5547,7 @@
       "number": 723,
       "title": "docs(reports): 晚报 2026-12-18 20:00 归档【绿】",
       "state": "open",
-      "updated_at": "2026-12-18T12:22:15Z",
+      "updated_at": "2026-12-19T00:04:46Z",
       "pull_request": {
         "merged_at": null
       }
@@ -5651,6 +5651,127 @@
       "pull_request": {
         "merged_at": "2026-12-17T23:06:08Z"
       }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/72",
+      "number": 72,
+      "title": "chore(manifest): 重新生成安装清单（3d-metal-material 补 version 后 select 7.45→7.70）",
+      "state": "closed",
+      "updated_at": "2026-12-19T15:53:21Z",
+      "pull_request": {
+        "merged_at": "2026-12-19T15:53:18Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/71",
+      "number": 71,
+      "title": "fix(skills): 修复 9 个 SKILL.md frontmatter 严格 YAML 解析失败",
+      "state": "closed",
+      "updated_at": "2026-12-19T15:49:18Z",
+      "pull_request": {
+        "merged_at": "2026-12-19T15:49:16Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/749",
+      "number": 749,
+      "title": "docs(journey): 经理补 2026-12-19 当天节【绿】",
+      "state": "open",
+      "updated_at": "2026-12-19T11:03:59Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/748",
+      "number": 748,
+      "title": "docs(journey): 测试AI 2026-12-19 当日节（四张 PR 重基 + 自报更正）【黄】",
+      "state": "open",
+      "updated_at": "2026-12-19T11:08:15Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/747",
+      "number": 747,
+      "title": "docs(reports): 中报 2026-12-19 13:00 归档【绿】",
+      "state": "open",
+      "updated_at": "2026-12-19T05:05:56Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/745",
+      "number": 745,
+      "title": "docs(reports): 经理本人页补 2026-12-19 days[] 与 now/decide 现态【绿】",
+      "state": "open",
+      "updated_at": "2026-12-19T00:03:41Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/744",
+      "number": 744,
+      "title": "docs(reports): 早报 2026-12-19 07:00 归档【绿】",
+      "state": "open",
+      "updated_at": "2026-12-18T23:05:06Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/743",
+      "number": 743,
+      "title": "docs(reports): 全栈本人页补 12-19 days[] 与 now tab 现态，订正 12-18 合入口径【绿】",
+      "state": "open",
+      "updated_at": "2026-12-19T00:08:13Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/742",
+      "number": 742,
+      "title": "docs(reports): 产品AI 补 2026-12-19 本人节与当日 journey【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-18T23:11:48Z",
+      "pull_request": {
+        "merged_at": "2026-12-18T23:11:48Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/ailiaixue/pbl/pull/349",
+      "number": 349,
+      "title": "docs(asr): 简化 QA 现场流程为正常录音 (Refs #332)",
+      "state": "closed",
+      "updated_at": "2026-12-18T23:01:35Z",
+      "pull_request": {
+        "merged_at": "2026-12-18T23:01:35Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/739",
+      "number": 739,
+      "title": "fix(app): 晨间链播报第 9 段越界——chainStepName 补收尾守卫，收束段可达且 finishRun 触发【黄】",
+      "state": "open",
+      "updated_at": "2026-12-19T00:02:38Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/68",
+      "number": 68,
+      "title": "Support macOS and Linux in the skill store sync",
+      "state": "open",
+      "updated_at": "2026-12-18T23:11:26Z",
+      "pull_request": {
+        "merged_at": null
+      }
     }
-  ]
+  ],
+  "search_type": "issues"
 }

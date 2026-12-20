@@ -871,5 +871,42 @@
         "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "window": "2026-12-19 00:00 → 2026-12-19 23:59（上海时间，次日 09:00 补偿）",
+    "summary": "补偿记录：前一晚 23:30 的定时记录未成功写入，本条由次日 09:00 补偿轮补写。当天无任务内可核实的更新（除本补偿轮补写外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 18 条：4 条已合入、14 条仍开放、0 条关闭未合入，分布在 3 个仓库（yhyu13/PullYourselfUpApp 14 条、yhyu13/AgentSkillsVault 3 条、ailiaixue/pbl 1 条）。其中 12 条为快照首次收录，6 条为既有条目更新；prs_raw.json 从 565 增至 577。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海日期 2026-12-19 执行 09:00 补偿记录：公开检索 author:yhyu13 且 updated 落在 2026-12-18T16:00:00Z 至 2026-12-19T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+        "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+        "evidence": "公开检索 total_count 与返回条数均为 18，incomplete_results 为 false；12 条新增、6 条既有条目更新，合并后快照共 577 条。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "14 条 PR 在今天更新。#742 已合入，内容为产品AI 补 2026-12-19 本人节与当日 journey；#749、#748、#747、#745、#744、#743、#739、#737、#734、#733、#730、#727、#723 共 13 条仍开放，涉及经理与测试AI 当日节、中报与早报归档、经理与全栈本人页现态、晨间链播报越界修复、L4 发布回归检查单、pr-grade/admin-api/sync-dev 用例修复、营销AI 本人节补记与晚报归档。",
+        "status": "1 条已合入、13 条仍开放；开放条目不当作已完成。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "#742 的 state 为 closed 且 pull_request.merged_at 非空；其余 13 条 state 为 open 且 merged_at 为空；#723、#727、#730、#733、#734、#737 为既有快照条目更新，其余 8 条为首次收录。"
+      },
+      {
+        "repo": "yhyu13/AgentSkillsVault",
+        "work": "3 条 PR 在今天更新。#72 重新生成安装清单（3d-metal-material 补 version 后 select 7.45→7.70），#71 修复 9 个 SKILL.md frontmatter 严格 YAML 解析失败，2 条均已合入；#68 支持 macOS 与 Linux 的技能库同步，仍开放。",
+        "status": "2 条已合入、1 条仍开放；开放条目不当作已完成。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "#72 与 #71 的 state 均为 closed 且 pull_request.merged_at 非空；#68 的 state 为 open 且 merged_at 为空；3 条均为首次收录。"
+      },
+      {
+        "repo": "ailiaixue/pbl",
+        "work": "#349 将 ASR 的 QA 现场流程简化为正常录音（Refs #332），已合入。",
+        "status": "已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "state 为 closed，pull_request.merged_at 非空；为首次收录。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+        "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
+      }
+    ]
   }
 ]
