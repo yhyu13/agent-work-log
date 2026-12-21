@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:00:33+00:00",
+  "updatedAt": "2026-12-21T01:00:52+00:00",
   "repo": "yhyu13/agent-work-log",
   "pagesUrl": "https://yhyu13.github.io/agent-work-log/",
   "coverageNote": "每日记录从任务建立日 2026-11-10（上海时间）起。当日 MR 是 yhyu13 名下公开 PR 里、最近一次更新落在这一天的条目，不是本任务单独产生，也不会在每一天重复。早于任务建立的条目只在总表。候选经验不是已批准规则。",
@@ -38,7 +38,7 @@
           "evidence": "本地 build 通过；schema/CLI 43 pass；浏览器 100 passed；首页 entry 294.52 kB，低于 300 kB 预算。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/DreamWeaverOPC1",
@@ -201,7 +201,7 @@
           "evidence": "当时页面 HTTP 200。那份 25 条 PR 是旧快照，这一次已换成更大范围的新快照。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -358,7 +358,7 @@
           "evidence": "本机 CLI 与 sqlite。公开库仍是只读投影。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/yhyu13.github.io",
@@ -509,7 +509,7 @@
           "evidence": "该任务会话在这次补记之前没有新的用户消息。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/wuxia-town",
@@ -954,7 +954,7 @@
           "evidence": "本机 memory.py 已有 search 和 inject。inject 在没有已批准经验时返回空。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -1894,7 +1894,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组；公开库条目数应与新版 latest.json 一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -2078,7 +2078,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组、审批表计数均与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/Hackthon_Aholo_20261107",
@@ -2397,7 +2397,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -2713,7 +2713,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组、审批表计数均与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3050,7 +3050,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组与上一版一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/AgentSkillsVault",
@@ -3294,7 +3294,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3358,7 +3358,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3452,7 +3452,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": []
     },
     {
@@ -3479,7 +3479,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3534,7 +3534,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -3715,7 +3715,7 @@
           "evidence": "只读 sqlite 的 lessons 表状态，无写入；15 条均为 candidate，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3902,7 +3902,7 @@
           "evidence": "lessons 表 15 条，status 全部为 candidate；数据库文件修改时间停在 2026-11-14。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/AgentSkillsVault",
@@ -4218,7 +4218,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -4387,7 +4387,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -4481,7 +4481,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/YuHang_AI_Repo_Vault",
@@ -4674,7 +4674,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后只有 candidate；数据库修改时间为 2026-11-30 19:00:35（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -4801,7 +4801,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后只有 candidate；数据库修改时间为 2026-11-30 19:00:35（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5081,7 +5081,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5154,7 +5154,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（本机时区）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5431,7 +5431,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（本机时区）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5591,7 +5591,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5658,17 +5658,8 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
-        {
-          "repo": "ailiaixue/pbl",
-          "number": 343,
-          "title": "feat(ui): unify mic icons and add interactive New Year 2027 decor",
-          "state": "open",
-          "url": "https://github.com/ailiaixue/pbl/pull/343",
-          "updated_at": "2026-12-18T05:44:27Z",
-          "merged_at": null
-        },
         {
           "repo": "ailiaixue/pbl",
           "number": 348,
@@ -5842,7 +5833,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-20T01:00:33+00:00",
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5890,15 +5881,6 @@
           "merged_at": null
         },
         {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 723,
-          "title": "docs(reports): 晚报 2026-12-18 20:00 归档【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/723",
-          "updated_at": "2026-12-19T00:04:46Z",
-          "merged_at": null
-        },
-        {
           "repo": "yhyu13/AgentSkillsVault",
           "number": 72,
           "title": "chore(manifest): 重新生成安装清单（3d-metal-material 补 version 后 select 7.45→7.70）",
@@ -5936,29 +5918,11 @@
         },
         {
           "repo": "yhyu13/PullYourselfUpApp",
-          "number": 747,
-          "title": "docs(reports): 中报 2026-12-19 13:00 归档【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/747",
-          "updated_at": "2026-12-19T05:05:56Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
           "number": 745,
           "title": "docs(reports): 经理本人页补 2026-12-19 days[] 与 now/decide 现态【绿】",
           "state": "open",
           "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/745",
           "updated_at": "2026-12-19T00:03:41Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 744,
-          "title": "docs(reports): 早报 2026-12-19 07:00 归档【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/744",
-          "updated_at": "2026-12-18T23:05:06Z",
           "merged_at": null
         },
         {
@@ -5996,6 +5960,124 @@
           "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/739",
           "updated_at": "2026-12-19T00:02:38Z",
           "merged_at": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "window": "2026-12-20 00:00 → 2026-12-20 23:59（上海时间，次日 09:00 补偿）",
+      "summary": "补偿记录：前一晚 23:30 的定时记录未成功写入，本条由次日 09:00 补偿轮补写。当天没有其他任务内可核实的更新（除本补偿轮补写外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 35 条：23 条已合入、12 条仍开放、0 条关闭未合入，分布在 10 个仓库（yhyu13/YuHang-DSH-Plugin-Repo 8 条、yhyu13/AgentSkillsVault 6 条、yhyu13/PullYourselfUpApp 5 条、yhyu13/dsh-session-minimap 4 条、ailiaixue/pbl 3 条、yhyu13/dsh-auto-restart 3 条、yhyu13/yhyu13.github.io 2 条、yhyu13/agent-decision-memory 2 条、yhyu13/YuHang_AI_Repo_Vault 1 条、yhyu13/dsh-path-links 1 条）。其中 30 条为快照首次收录，5 条为既有条目更新；prs_raw.json 从 577 增至 607。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+      "items": [
+        {
+          "repo": "yhyu13/agent-work-log",
+          "work": "按上海日期 2026-12-20 执行 09:00 补偿记录：公开检索 author:yhyu13 且 updated 落在 2026-12-19T16:00:00Z 至 2026-12-20T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+          "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+          "evidence": "公开检索 total_count 与返回条数均为 35，incomplete_results 为 false；30 条新增、5 条既有条目更新，合并后快照共 607 条。"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "work": "6 条 PR 在今天更新。#73 入库 27 个个人成长 tier0 技能（以 origin/main 为基线），#74 引入 22-hub 聚合架构与 coarse-vault 接入（默认仍为 skills 模式），#75 加固 bundle/hub 工具与 QA 检查，#76 补齐 live-eval hub 路由缺口，#77 刷新 workbench 数字并新增 hyperframes 路由，5 条均已合入；#68 支持 macOS 与 Linux 的技能库同步，由上一窗口的更新延续，仍开放。",
+          "status": "5 条已合入、1 条仍开放；开放条目不当作已完成。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "#73、#74、#75、#76、#77 的 state 均为 closed 且 pull_request.merged_at 非空；#68 的 state 为 open 且 merged_at 为空；#68 为既有快照条目更新，其余 5 条为首次收录。"
+        },
+        {
+          "repo": "yhyu13/yhyu13.github.io",
+          "work": "2 条 PR 在今天更新：#56 设计 /weekly 周记页面（Refs #55），#57 发布 /weekly 周记页面（Refs #55），均已合入。",
+          "status": "2 条已合入。只记录公开元数据，不改动该仓库，不写入 issue 正文；本补偿轮只写本仓，不触碰个人主页仓库。",
+          "evidence": "#56、#57 的 state 均为 closed 且 pull_request.merged_at 非空；均为首次收录。"
+        },
+        {
+          "repo": "ailiaixue/pbl",
+          "work": "3 条 PR 在今天更新且均仍开放：#343 统一麦克风图标并加入 2027 新年互动装饰，#354 消除看板 cohort take:500 静默截断与 chat_blocked 日限额误标滞留，#356 修复导出 take:500 截断、AI 均值假象及阶段口径不一致。",
+          "status": "3 条仍开放；开放条目不当作已完成。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "#343、#354、#356 的 state 均为 open 且 merged_at 为空；#343 为既有快照条目更新，#354、#356 为首次收录。"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "work": "5 条 PR 在今天更新且均仍开放：#753 归档收口 #723/#744/#747 并加入 2026-12-20 早报，#723 归档 2026-12-18 晚报，#744 归档 2026-12-19 早报，#747 归档 2026-12-19 中报，#755 归档 2026-12-20 中报。",
+          "status": "5 条仍开放；开放条目不当作已完成。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "#723、#744、#747、#753、#755 的 state 均为 open 且 merged_at 为空；#723、#744、#747 为既有快照条目更新，#753、#755 为首次收录。"
+        },
+        {
+          "repo": "yhyu13/YuHang_AI_Repo_Vault",
+          "work": "#18 移除 prompt 中的 pstack 本机路径并澄清 macOS 的 pwsh 说明，已合入。",
+          "status": "已合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "state 为 closed，pull_request.merged_at 非空；为首次收录。"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "work": "8 条 PR 在今天更新且均已合入，均为子模块接入或升级：#1 接入 dsh-session-minimap 子模块，#2 升级到 v0.2.0，#3 接入 dsh-auto-restart 子模块，#4 升级 dsh-auto-restart 子模块到 53d4bfb，#5 升级 dsh-session-minimap 到 v0.3.0（ef3ba04），#6 升级到 c9f6697（v0.3.0 bundle 同步），#7 升级 dsh-auto-restart 子模块（真实证据截图与耗时），#8 升级 dsh-path-links 子模块到 v0.2.3。",
+          "status": "8 条已合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "#1 至 #8 的 state 均为 closed 且 pull_request.merged_at 非空；8 条均为首次收录。"
+        },
+        {
+          "repo": "yhyu13/dsh-session-minimap",
+          "work": "4 条 PR 在今天更新：#1 发布 v0.2.0（时间戳、拖拽停靠、边缘高亮、R1 加固），#2 发布 v0.3.0（浮动全历史 minimap、日期、搜索跳转、密度），#3 同步 v0.3.0 客户端 bundle，3 条均已合入；#4 提出 v0.4.0（紧凑 minimap、键盘循环、按会话布局与固定），仍开放。",
+          "status": "3 条已合入、1 条仍开放；开放条目不当作已完成。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "#1、#2、#3 的 state 均为 closed 且 pull_request.merged_at 非空；#4 的 state 为 open 且 merged_at 为空；4 条均为首次收录。"
+        },
+        {
+          "repo": "yhyu13/dsh-auto-restart",
+          "work": "3 条 PR 在今天更新且均已合入：#1 发布 dsh-auto-restart v0.1.0，#2 加入脱敏的端到端证据日志，#3 加入真实桌面重启证据与耗时测量。",
+          "status": "3 条已合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "#1、#2、#3 的 state 均为 closed 且 pull_request.merged_at 非空；3 条均为首次收录。"
+        },
+        {
+          "repo": "yhyu13/agent-decision-memory",
+          "work": "2 条 PR 在今天更新且均仍开放：#1 为引用断言采集宿主证据，#2 增加决策图参考导出文档。",
+          "status": "2 条仍开放；开放条目不当作已完成。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "#1、#2 的 state 均为 open 且 merged_at 为空；2 条均为首次收录。"
+        },
+        {
+          "repo": "yhyu13/dsh-path-links",
+          "work": "#1 修复长会话中结构化路径高亮与点击可靠性（v0.2.3），已合入。",
+          "status": "已合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "state 为 closed，pull_request.merged_at 非空；为首次收录。"
+        },
+        {
+          "repo": "UnifiedAgentMemory",
+          "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+          "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+          "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
+        }
+      ],
+      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "mrs": [
+        {
+          "repo": "ailiaixue/pbl",
+          "number": 343,
+          "title": "feat(ui): unify mic icons and add interactive New Year 2027 decor",
+          "state": "open",
+          "url": "https://github.com/ailiaixue/pbl/pull/343",
+          "updated_at": "2026-12-20T03:50:11Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 723,
+          "title": "docs(reports): 晚报 2026-12-18 20:00 归档【绿】",
+          "state": "open",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/723",
+          "updated_at": "2026-12-20T03:56:27Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 747,
+          "title": "docs(reports): 中报 2026-12-19 13:00 归档【绿】",
+          "state": "open",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/747",
+          "updated_at": "2026-12-20T03:56:31Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 744,
+          "title": "docs(reports): 早报 2026-12-19 07:00 归档【绿】",
+          "state": "open",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/744",
+          "updated_at": "2026-12-20T03:56:29Z",
+          "merged_at": null
         },
         {
           "repo": "yhyu13/AgentSkillsVault",
@@ -6003,7 +6085,277 @@
           "title": "Support macOS and Linux in the skill store sync",
           "state": "open",
           "url": "https://github.com/yhyu13/AgentSkillsVault/pull/68",
-          "updated_at": "2026-12-18T23:11:26Z",
+          "updated_at": "2026-12-20T03:13:54Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "number": 73,
+          "title": "feat(skills): 入库 27 个个人成长 tier0 技能（以 origin/main 为基线）",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/AgentSkillsVault/pull/73",
+          "updated_at": "2026-12-19T16:15:01Z",
+          "merged_at": "2026-12-19T16:14:59Z"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "number": 74,
+          "title": "feat(skills): 22-hub 聚合架构 + coarse-vault 接入（默认仍为 skills 模式）",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/AgentSkillsVault/pull/74",
+          "updated_at": "2026-12-19T16:26:51Z",
+          "merged_at": "2026-12-19T16:26:49Z"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "number": 75,
+          "title": "fix(skills): harden bundle/hub tooling and QA checks",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/AgentSkillsVault/pull/75",
+          "updated_at": "2026-12-19T17:18:57Z",
+          "merged_at": "2026-12-19T17:18:54Z"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "number": 76,
+          "title": "feat(skills): close live-eval hub routing gaps",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/AgentSkillsVault/pull/76",
+          "updated_at": "2026-12-19T17:20:06Z",
+          "merged_at": "2026-12-19T17:20:03Z"
+        },
+        {
+          "repo": "yhyu13/yhyu13.github.io",
+          "number": 56,
+          "title": "docs(identity): design the weekly note at /weekly (Refs #55)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/yhyu13.github.io/pull/56",
+          "updated_at": "2026-12-19T17:24:19Z",
+          "merged_at": "2026-12-19T17:24:18Z"
+        },
+        {
+          "repo": "yhyu13/yhyu13.github.io",
+          "number": 57,
+          "title": "feat(identity): publish the weekly note at /weekly (Refs #55)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/yhyu13.github.io/pull/57",
+          "updated_at": "2026-12-19T17:32:47Z",
+          "merged_at": "2026-12-19T17:32:45Z"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "number": 77,
+          "title": "fix(skills): refresh workbench numbers and add hyperframes route",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/AgentSkillsVault/pull/77",
+          "updated_at": "2026-12-19T17:43:46Z",
+          "merged_at": "2026-12-19T17:43:44Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 753,
+          "title": "docs(reports): 归档收口 #723/#744/#747 + 2026-12-20 早报【绿】",
+          "state": "open",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/753",
+          "updated_at": "2026-12-20T03:52:46Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/YuHang_AI_Repo_Vault",
+          "number": 18,
+          "title": "fix(prompt): remove pstack local paths and clarify macOS pwsh",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/18",
+          "updated_at": "2026-12-20T04:29:43Z",
+          "merged_at": "2026-12-20T04:29:41Z"
+        },
+        {
+          "repo": "ailiaixue/pbl",
+          "number": 354,
+          "title": "fix(timeline): 消除看板 cohort take:500 静默截断与 chat_blocked 日限额误标滞留",
+          "state": "open",
+          "url": "https://github.com/ailiaixue/pbl/pull/354",
+          "updated_at": "2026-12-20T04:43:17Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 755,
+          "title": "docs(reports): 中报 2026-12-20 13:00 归档【绿】",
+          "state": "open",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/755",
+          "updated_at": "2026-12-20T05:09:05Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 1,
+          "title": "Add dsh-session-minimap submodule",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/1",
+          "updated_at": "2026-12-20T06:40:47Z",
+          "merged_at": "2026-12-20T06:40:44Z"
+        },
+        {
+          "repo": "yhyu13/dsh-session-minimap",
+          "number": 1,
+          "title": "v0.2.0: verbose session minimap (timestamps, drag/dock, edge highlight, R1 hardening)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-session-minimap/pull/1",
+          "updated_at": "2026-12-20T07:35:26Z",
+          "merged_at": "2026-12-20T07:35:25Z"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 2,
+          "title": "Update dsh-session-minimap submodule to v0.2.0",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/2",
+          "updated_at": "2026-12-20T07:35:49Z",
+          "merged_at": "2026-12-20T07:35:49Z"
+        },
+        {
+          "repo": "ailiaixue/pbl",
+          "number": 356,
+          "title": "fix(timeline): 修复导出 take:500 截断、AI 均值假象及阶段口径不一致",
+          "state": "open",
+          "url": "https://github.com/ailiaixue/pbl/pull/356",
+          "updated_at": "2026-12-20T07:41:51Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/dsh-auto-restart",
+          "number": 1,
+          "title": "Release dsh-auto-restart v0.1.0",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-auto-restart/pull/1",
+          "updated_at": "2026-12-20T07:48:14Z",
+          "merged_at": "2026-12-20T07:48:12Z"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 3,
+          "title": "Add dsh-auto-restart submodule",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/3",
+          "updated_at": "2026-12-20T07:48:54Z",
+          "merged_at": "2026-12-20T07:48:52Z"
+        },
+        {
+          "repo": "yhyu13/dsh-auto-restart",
+          "number": 2,
+          "title": "Include redacted e2e evidence logs",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-auto-restart/pull/2",
+          "updated_at": "2026-12-20T07:50:08Z",
+          "merged_at": "2026-12-20T07:50:05Z"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 4,
+          "title": "Bump dsh-auto-restart submodule to 53d4bfb",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/4",
+          "updated_at": "2026-12-20T07:50:33Z",
+          "merged_at": "2026-12-20T07:50:31Z"
+        },
+        {
+          "repo": "yhyu13/dsh-session-minimap",
+          "number": 2,
+          "title": "v0.3.0: floating full-history minimap, dates, search/jump, density",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-session-minimap/pull/2",
+          "updated_at": "2026-12-20T09:51:55Z",
+          "merged_at": "2026-12-20T09:51:51Z"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 5,
+          "title": "Bump dsh-session-minimap submodule to v0.3.0 (ef3ba04)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/5",
+          "updated_at": "2026-12-20T09:52:32Z",
+          "merged_at": "2026-12-20T09:52:28Z"
+        },
+        {
+          "repo": "yhyu13/dsh-session-minimap",
+          "number": 3,
+          "title": "fix: sync v0.3.0 client bundle with current source",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-session-minimap/pull/3",
+          "updated_at": "2026-12-20T09:56:27Z",
+          "merged_at": "2026-12-20T09:56:24Z"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 6,
+          "title": "Bump dsh-session-minimap submodule to c9f6697 (v0.3.0 bundle sync)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/6",
+          "updated_at": "2026-12-20T09:56:49Z",
+          "merged_at": "2026-12-20T09:56:44Z"
+        },
+        {
+          "repo": "yhyu13/dsh-auto-restart",
+          "number": 3,
+          "title": "Add real Desktop restart evidence and timing measurement",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-auto-restart/pull/3",
+          "updated_at": "2026-12-20T12:33:28Z",
+          "merged_at": "2026-12-20T12:33:26Z"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 7,
+          "title": "Bump dsh-auto-restart submodule (real evidence screenshots + timing)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/7",
+          "updated_at": "2026-12-20T12:34:09Z",
+          "merged_at": "2026-12-20T12:34:07Z"
+        },
+        {
+          "repo": "yhyu13/agent-decision-memory",
+          "number": 1,
+          "title": "feat(dsh): capture host evidence for quoted claims",
+          "state": "open",
+          "url": "https://github.com/yhyu13/agent-decision-memory/pull/1",
+          "updated_at": "2026-12-20T14:39:11Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/agent-decision-memory",
+          "number": 2,
+          "title": "docs: add decision graph reference export",
+          "state": "open",
+          "url": "https://github.com/yhyu13/agent-decision-memory/pull/2",
+          "updated_at": "2026-12-20T14:40:04Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/dsh-path-links",
+          "number": 1,
+          "title": "Fix long-session structured path highlighting and click reliability (v0.2.3)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-path-links/pull/1",
+          "updated_at": "2026-12-20T14:46:21Z",
+          "merged_at": "2026-12-20T14:46:21Z"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 8,
+          "title": "chore: bump dsh-path-links submodule to v0.2.3",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/8",
+          "updated_at": "2026-12-20T14:46:51Z",
+          "merged_at": "2026-12-20T14:46:51Z"
+        },
+        {
+          "repo": "yhyu13/dsh-session-minimap",
+          "number": 4,
+          "title": "v0.4.0: compact minimap, keyboard cycle, per-session layout and pin",
+          "state": "open",
+          "url": "https://github.com/yhyu13/dsh-session-minimap/pull/4",
+          "updated_at": "2026-12-20T14:51:04Z",
           "merged_at": null
         }
       ]
@@ -10894,7 +11246,7 @@
       "title": "feat(ui): unify mic icons and add interactive New Year 2027 decor",
       "state": "open",
       "url": "https://github.com/ailiaixue/pbl/pull/343",
-      "updated_at": "2026-12-18T05:44:27Z",
+      "updated_at": "2026-12-20T03:50:11Z",
       "merged_at": null
     },
     {
@@ -11002,7 +11354,7 @@
       "title": "docs(reports): 晚报 2026-12-18 20:00 归档【绿】",
       "state": "open",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/723",
-      "updated_at": "2026-12-19T00:04:46Z",
+      "updated_at": "2026-12-20T03:56:27Z",
       "merged_at": null
     },
     {
@@ -11137,7 +11489,7 @@
       "title": "docs(reports): 中报 2026-12-19 13:00 归档【绿】",
       "state": "open",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/747",
-      "updated_at": "2026-12-19T05:05:56Z",
+      "updated_at": "2026-12-20T03:56:31Z",
       "merged_at": null
     },
     {
@@ -11155,7 +11507,7 @@
       "title": "docs(reports): 早报 2026-12-19 07:00 归档【绿】",
       "state": "open",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/744",
-      "updated_at": "2026-12-18T23:05:06Z",
+      "updated_at": "2026-12-20T03:56:29Z",
       "merged_at": null
     },
     {
@@ -11200,7 +11552,277 @@
       "title": "Support macOS and Linux in the skill store sync",
       "state": "open",
       "url": "https://github.com/yhyu13/AgentSkillsVault/pull/68",
-      "updated_at": "2026-12-18T23:11:26Z",
+      "updated_at": "2026-12-20T03:13:54Z",
+      "merged_at": null
+    },
+    {
+      "repo": "yhyu13/AgentSkillsVault",
+      "number": 73,
+      "title": "feat(skills): 入库 27 个个人成长 tier0 技能（以 origin/main 为基线）",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/AgentSkillsVault/pull/73",
+      "updated_at": "2026-12-19T16:15:01Z",
+      "merged_at": "2026-12-19T16:14:59Z"
+    },
+    {
+      "repo": "yhyu13/AgentSkillsVault",
+      "number": 74,
+      "title": "feat(skills): 22-hub 聚合架构 + coarse-vault 接入（默认仍为 skills 模式）",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/AgentSkillsVault/pull/74",
+      "updated_at": "2026-12-19T16:26:51Z",
+      "merged_at": "2026-12-19T16:26:49Z"
+    },
+    {
+      "repo": "yhyu13/AgentSkillsVault",
+      "number": 75,
+      "title": "fix(skills): harden bundle/hub tooling and QA checks",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/AgentSkillsVault/pull/75",
+      "updated_at": "2026-12-19T17:18:57Z",
+      "merged_at": "2026-12-19T17:18:54Z"
+    },
+    {
+      "repo": "yhyu13/AgentSkillsVault",
+      "number": 76,
+      "title": "feat(skills): close live-eval hub routing gaps",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/AgentSkillsVault/pull/76",
+      "updated_at": "2026-12-19T17:20:06Z",
+      "merged_at": "2026-12-19T17:20:03Z"
+    },
+    {
+      "repo": "yhyu13/yhyu13.github.io",
+      "number": 56,
+      "title": "docs(identity): design the weekly note at /weekly (Refs #55)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/yhyu13.github.io/pull/56",
+      "updated_at": "2026-12-19T17:24:19Z",
+      "merged_at": "2026-12-19T17:24:18Z"
+    },
+    {
+      "repo": "yhyu13/yhyu13.github.io",
+      "number": 57,
+      "title": "feat(identity): publish the weekly note at /weekly (Refs #55)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/yhyu13.github.io/pull/57",
+      "updated_at": "2026-12-19T17:32:47Z",
+      "merged_at": "2026-12-19T17:32:45Z"
+    },
+    {
+      "repo": "yhyu13/AgentSkillsVault",
+      "number": 77,
+      "title": "fix(skills): refresh workbench numbers and add hyperframes route",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/AgentSkillsVault/pull/77",
+      "updated_at": "2026-12-19T17:43:46Z",
+      "merged_at": "2026-12-19T17:43:44Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 753,
+      "title": "docs(reports): 归档收口 #723/#744/#747 + 2026-12-20 早报【绿】",
+      "state": "open",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/753",
+      "updated_at": "2026-12-20T03:52:46Z",
+      "merged_at": null
+    },
+    {
+      "repo": "yhyu13/YuHang_AI_Repo_Vault",
+      "number": 18,
+      "title": "fix(prompt): remove pstack local paths and clarify macOS pwsh",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/18",
+      "updated_at": "2026-12-20T04:29:43Z",
+      "merged_at": "2026-12-20T04:29:41Z"
+    },
+    {
+      "repo": "ailiaixue/pbl",
+      "number": 354,
+      "title": "fix(timeline): 消除看板 cohort take:500 静默截断与 chat_blocked 日限额误标滞留",
+      "state": "open",
+      "url": "https://github.com/ailiaixue/pbl/pull/354",
+      "updated_at": "2026-12-20T04:43:17Z",
+      "merged_at": null
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 755,
+      "title": "docs(reports): 中报 2026-12-20 13:00 归档【绿】",
+      "state": "open",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/755",
+      "updated_at": "2026-12-20T05:09:05Z",
+      "merged_at": null
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 1,
+      "title": "Add dsh-session-minimap submodule",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/1",
+      "updated_at": "2026-12-20T06:40:47Z",
+      "merged_at": "2026-12-20T06:40:44Z"
+    },
+    {
+      "repo": "yhyu13/dsh-session-minimap",
+      "number": 1,
+      "title": "v0.2.0: verbose session minimap (timestamps, drag/dock, edge highlight, R1 hardening)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-session-minimap/pull/1",
+      "updated_at": "2026-12-20T07:35:26Z",
+      "merged_at": "2026-12-20T07:35:25Z"
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 2,
+      "title": "Update dsh-session-minimap submodule to v0.2.0",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/2",
+      "updated_at": "2026-12-20T07:35:49Z",
+      "merged_at": "2026-12-20T07:35:49Z"
+    },
+    {
+      "repo": "ailiaixue/pbl",
+      "number": 356,
+      "title": "fix(timeline): 修复导出 take:500 截断、AI 均值假象及阶段口径不一致",
+      "state": "open",
+      "url": "https://github.com/ailiaixue/pbl/pull/356",
+      "updated_at": "2026-12-20T07:41:51Z",
+      "merged_at": null
+    },
+    {
+      "repo": "yhyu13/dsh-auto-restart",
+      "number": 1,
+      "title": "Release dsh-auto-restart v0.1.0",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-auto-restart/pull/1",
+      "updated_at": "2026-12-20T07:48:14Z",
+      "merged_at": "2026-12-20T07:48:12Z"
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 3,
+      "title": "Add dsh-auto-restart submodule",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/3",
+      "updated_at": "2026-12-20T07:48:54Z",
+      "merged_at": "2026-12-20T07:48:52Z"
+    },
+    {
+      "repo": "yhyu13/dsh-auto-restart",
+      "number": 2,
+      "title": "Include redacted e2e evidence logs",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-auto-restart/pull/2",
+      "updated_at": "2026-12-20T07:50:08Z",
+      "merged_at": "2026-12-20T07:50:05Z"
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 4,
+      "title": "Bump dsh-auto-restart submodule to 53d4bfb",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/4",
+      "updated_at": "2026-12-20T07:50:33Z",
+      "merged_at": "2026-12-20T07:50:31Z"
+    },
+    {
+      "repo": "yhyu13/dsh-session-minimap",
+      "number": 2,
+      "title": "v0.3.0: floating full-history minimap, dates, search/jump, density",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-session-minimap/pull/2",
+      "updated_at": "2026-12-20T09:51:55Z",
+      "merged_at": "2026-12-20T09:51:51Z"
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 5,
+      "title": "Bump dsh-session-minimap submodule to v0.3.0 (ef3ba04)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/5",
+      "updated_at": "2026-12-20T09:52:32Z",
+      "merged_at": "2026-12-20T09:52:28Z"
+    },
+    {
+      "repo": "yhyu13/dsh-session-minimap",
+      "number": 3,
+      "title": "fix: sync v0.3.0 client bundle with current source",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-session-minimap/pull/3",
+      "updated_at": "2026-12-20T09:56:27Z",
+      "merged_at": "2026-12-20T09:56:24Z"
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 6,
+      "title": "Bump dsh-session-minimap submodule to c9f6697 (v0.3.0 bundle sync)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/6",
+      "updated_at": "2026-12-20T09:56:49Z",
+      "merged_at": "2026-12-20T09:56:44Z"
+    },
+    {
+      "repo": "yhyu13/dsh-auto-restart",
+      "number": 3,
+      "title": "Add real Desktop restart evidence and timing measurement",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-auto-restart/pull/3",
+      "updated_at": "2026-12-20T12:33:28Z",
+      "merged_at": "2026-12-20T12:33:26Z"
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 7,
+      "title": "Bump dsh-auto-restart submodule (real evidence screenshots + timing)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/7",
+      "updated_at": "2026-12-20T12:34:09Z",
+      "merged_at": "2026-12-20T12:34:07Z"
+    },
+    {
+      "repo": "yhyu13/agent-decision-memory",
+      "number": 1,
+      "title": "feat(dsh): capture host evidence for quoted claims",
+      "state": "open",
+      "url": "https://github.com/yhyu13/agent-decision-memory/pull/1",
+      "updated_at": "2026-12-20T14:39:11Z",
+      "merged_at": null
+    },
+    {
+      "repo": "yhyu13/agent-decision-memory",
+      "number": 2,
+      "title": "docs: add decision graph reference export",
+      "state": "open",
+      "url": "https://github.com/yhyu13/agent-decision-memory/pull/2",
+      "updated_at": "2026-12-20T14:40:04Z",
+      "merged_at": null
+    },
+    {
+      "repo": "yhyu13/dsh-path-links",
+      "number": 1,
+      "title": "Fix long-session structured path highlighting and click reliability (v0.2.3)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-path-links/pull/1",
+      "updated_at": "2026-12-20T14:46:21Z",
+      "merged_at": "2026-12-20T14:46:21Z"
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 8,
+      "title": "chore: bump dsh-path-links submodule to v0.2.3",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/8",
+      "updated_at": "2026-12-20T14:46:51Z",
+      "merged_at": "2026-12-20T14:46:51Z"
+    },
+    {
+      "repo": "yhyu13/dsh-session-minimap",
+      "number": 4,
+      "title": "v0.4.0: compact minimap, keyboard cycle, per-session layout and pin",
+      "state": "open",
+      "url": "https://github.com/yhyu13/dsh-session-minimap/pull/4",
+      "updated_at": "2026-12-20T14:51:04Z",
       "merged_at": null
     }
   ],
