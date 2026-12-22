@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:00:52+00:00",
+  "updatedAt": "2026-12-22T01:00:40+00:00",
   "repo": "yhyu13/agent-work-log",
   "pagesUrl": "https://yhyu13.github.io/agent-work-log/",
   "coverageNote": "每日记录从任务建立日 2026-11-10（上海时间）起。当日 MR 是 yhyu13 名下公开 PR 里、最近一次更新落在这一天的条目，不是本任务单独产生，也不会在每一天重复。早于任务建立的条目只在总表。候选经验不是已批准规则。",
@@ -38,7 +38,7 @@
           "evidence": "本地 build 通过；schema/CLI 43 pass；浏览器 100 passed；首页 entry 294.52 kB，低于 300 kB 预算。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/DreamWeaverOPC1",
@@ -201,7 +201,7 @@
           "evidence": "当时页面 HTTP 200。那份 25 条 PR 是旧快照，这一次已换成更大范围的新快照。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -358,7 +358,7 @@
           "evidence": "本机 CLI 与 sqlite。公开库仍是只读投影。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/yhyu13.github.io",
@@ -509,7 +509,7 @@
           "evidence": "该任务会话在这次补记之前没有新的用户消息。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/wuxia-town",
@@ -954,7 +954,7 @@
           "evidence": "本机 memory.py 已有 search 和 inject。inject 在没有已批准经验时返回空。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -1894,7 +1894,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组；公开库条目数应与新版 latest.json 一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -2078,7 +2078,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组、审批表计数均与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/Hackthon_Aholo_20261107",
@@ -2397,7 +2397,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -2713,7 +2713,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组、审批表计数均与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3050,7 +3050,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组与上一版一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/AgentSkillsVault",
@@ -3294,7 +3294,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3358,7 +3358,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3452,7 +3452,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": []
     },
     {
@@ -3479,7 +3479,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3534,7 +3534,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -3715,7 +3715,7 @@
           "evidence": "只读 sqlite 的 lessons 表状态，无写入；15 条均为 candidate，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3902,7 +3902,7 @@
           "evidence": "lessons 表 15 条，status 全部为 candidate；数据库文件修改时间停在 2026-11-14。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/AgentSkillsVault",
@@ -4218,7 +4218,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -4387,7 +4387,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -4481,7 +4481,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/YuHang_AI_Repo_Vault",
@@ -4674,7 +4674,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后只有 candidate；数据库修改时间为 2026-11-30 19:00:35（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -4801,7 +4801,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后只有 candidate；数据库修改时间为 2026-11-30 19:00:35（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5081,7 +5081,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5154,7 +5154,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（本机时区）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5431,7 +5431,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（本机时区）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5591,7 +5591,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5658,7 +5658,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5778,15 +5778,6 @@
           "merged_at": null
         },
         {
-          "repo": "yhyu13/YuHang_AI_Repo_Vault",
-          "number": 17,
-          "title": "Register AI Team Workflow and Torchlight OpenLLMWiki repositories",
-          "state": "open",
-          "url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/17",
-          "updated_at": "2026-12-18T04:48:48Z",
-          "merged_at": null
-        },
-        {
           "repo": "yhyu13/PullYourselfUpApp",
           "number": 708,
           "title": "docs(reports): 早报 2026-12-18 07:00 归档【绿】",
@@ -5833,7 +5824,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -6041,7 +6032,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-21T01:00:52+00:00",
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -6357,6 +6348,43 @@
           "url": "https://github.com/yhyu13/dsh-session-minimap/pull/4",
           "updated_at": "2026-12-20T14:51:04Z",
           "merged_at": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "window": "2026-12-21 00:00 → 2026-12-21 23:59（上海时间，次日 09:00 补偿）",
+      "summary": "补偿记录：前一晚 23:30 的定时记录未成功写入，本条由次日 09:00 补偿轮补写。当天没有其他任务内可核实的更新（除本补偿轮补写外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 1 条：1 条已合入、0 条仍开放、0 条关闭未合入，分布在 1 个仓库（yhyu13/YuHang_AI_Repo_Vault 1 条）。其中 0 条为快照首次收录，1 条为既有条目更新；prs_raw.json 仍为 607 条。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+      "items": [
+        {
+          "repo": "yhyu13/agent-work-log",
+          "work": "按上海日期 2026-12-21 执行 09:00 补偿记录：公开检索 author:yhyu13 且 updated 落在 2026-12-20T16:00:00Z 至 2026-12-21T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+          "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+          "evidence": "公开检索 total_count 与返回条数均为 1，incomplete_results 为 false；0 条新增、1 条既有条目更新，合并后快照共 607 条。"
+        },
+        {
+          "repo": "yhyu13/YuHang_AI_Repo_Vault",
+          "work": "1 条 PR 在今天更新并合入：#17 Register AI Team Workflow and Torchlight OpenLLMWiki repositories。该条目此前以 open、更新于 2026-12-18 的状态在快照中；今天更新为 state closed 且 pull_request.merged_at 非空（2026-12-21T09:11:48Z），按最近一次更新时间归入 2026-12-21。",
+          "status": "1 条已合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "state 为 closed 且 pull_request.merged_at 非空；为既有快照条目更新，非首次收录。"
+        },
+        {
+          "repo": "UnifiedAgentMemory",
+          "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+          "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+          "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
+        }
+      ],
+      "recordUpdatedAt": "2026-12-22T01:00:40+00:00",
+      "mrs": [
+        {
+          "repo": "yhyu13/YuHang_AI_Repo_Vault",
+          "number": 17,
+          "title": "Register AI Team Workflow and Torchlight OpenLLMWiki repositories",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/17",
+          "updated_at": "2026-12-21T09:11:48Z",
+          "merged_at": "2026-12-21T09:11:48Z"
         }
       ]
     }
@@ -11433,10 +11461,10 @@
       "repo": "yhyu13/YuHang_AI_Repo_Vault",
       "number": 17,
       "title": "Register AI Team Workflow and Torchlight OpenLLMWiki repositories",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/YuHang_AI_Repo_Vault/pull/17",
-      "updated_at": "2026-12-18T04:48:48Z",
-      "merged_at": null
+      "updated_at": "2026-12-21T09:11:48Z",
+      "merged_at": "2026-12-21T09:11:48Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
