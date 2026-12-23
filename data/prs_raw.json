@@ -1,5 +1,5 @@
 {
-  "total_count": 607,
+  "total_count": 609,
   "incomplete_results": false,
   "items": [
     {
@@ -6070,6 +6070,26 @@
       "updated_at": "2026-12-20T14:51:04Z",
       "pull_request": {
         "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/9",
+      "number": 9,
+      "title": "Bump dsh-auto-restart submodule for window placement restore",
+      "state": "closed",
+      "updated_at": "2026-12-22T13:17:31Z",
+      "pull_request": {
+        "merged_at": "2026-12-22T13:17:28Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-auto-restart/pull/4",
+      "number": 4,
+      "title": "Restore DSH window placement and foreground after restart",
+      "state": "closed",
+      "updated_at": "2026-12-22T13:17:01Z",
+      "pull_request": {
+        "merged_at": "2026-12-22T13:16:59Z"
       }
     }
   ],

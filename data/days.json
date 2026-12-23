@@ -1012,5 +1012,36 @@
         "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "window": "2026-12-22 00:00 → 2026-12-22 23:59（上海时间，次日 09:00 补偿）",
+    "summary": "补偿记录：前一晚 23:30 的定时记录未成功写入，本条由次日 09:00 补偿轮补写。当天没有其他任务内可核实的更新（除本补偿轮补写外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 2 条：2 条已合入、0 条仍开放、0 条关闭未合入，分布在 2 个仓库（yhyu13/YuHang-DSH-Plugin-Repo 1 条、yhyu13/dsh-auto-restart 1 条）。其中 2 条为快照首次收录，0 条为既有条目更新；prs_raw.json 为 609 条。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海日期 2026-12-22 执行 09:00 补偿记录：公开检索 author:yhyu13 且 updated 落在 2026-12-21T16:00:00Z 至 2026-12-22T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+        "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+        "evidence": "公开检索 total_count 与返回条数均为 2，incomplete_results 为 false；2 条新增、0 条既有条目更新，合并后快照共 609 条。"
+      },
+      {
+        "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+        "work": "1 条 PR 在今天更新并合入：#9 Bump dsh-auto-restart submodule for window placement restore。state 为 closed 且 pull_request.merged_at 非空（2026-12-22T13:17:28Z），按最近一次更新时间归入 2026-12-22。",
+        "status": "1 条已合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "state 为 closed 且 pull_request.merged_at 非空；为快照首次收录。"
+      },
+      {
+        "repo": "yhyu13/dsh-auto-restart",
+        "work": "1 条 PR 在今天更新并合入：#4 Restore DSH window placement and foreground after restart。state 为 closed 且 pull_request.merged_at 非空（2026-12-22T13:16:59Z），按最近一次更新时间归入 2026-12-22。",
+        "status": "1 条已合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "state 为 closed 且 pull_request.merged_at 非空；为快照首次收录。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+        "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
+      }
+    ]
   }
 ]
