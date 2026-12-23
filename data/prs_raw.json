@@ -1,5 +1,5 @@
 {
-  "total_count": 609,
+  "total_count": 625,
   "incomplete_results": false,
   "items": [
     {
@@ -6066,10 +6066,10 @@
       "html_url": "https://github.com/yhyu13/dsh-session-minimap/pull/4",
       "number": 4,
       "title": "v0.4.0: compact minimap, keyboard cycle, per-session layout and pin",
-      "state": "open",
-      "updated_at": "2026-12-20T14:51:04Z",
+      "state": "closed",
+      "updated_at": "2026-12-23T14:19:11Z",
       "pull_request": {
-        "merged_at": null
+        "merged_at": "2026-12-23T14:19:07Z"
       }
     },
     {
@@ -6090,6 +6090,166 @@
       "updated_at": "2026-12-22T13:17:01Z",
       "pull_request": {
         "merged_at": "2026-12-22T13:16:59Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/12",
+      "number": 12,
+      "title": "chore: bump dsh-session-minimap to v0.4.0",
+      "state": "closed",
+      "updated_at": "2026-12-23T14:19:49Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T14:19:45Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/11",
+      "number": 11,
+      "title": "Bump dsh-auto-restart submodule (restart controls, status, cancel grace, typing guard)",
+      "state": "closed",
+      "updated_at": "2026-12-23T14:19:17Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T14:19:15Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-auto-restart/pull/5",
+      "number": 5,
+      "title": "Add human restart controls, live session status, cancel grace and typing guard",
+      "state": "closed",
+      "updated_at": "2026-12-23T14:18:57Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T14:18:55Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/10",
+      "number": 10,
+      "title": "Add dsh-composer-ai submodule (v0.5.0)",
+      "state": "closed",
+      "updated_at": "2026-12-23T14:09:36Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T14:09:33Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-composer-ai/pull/1",
+      "number": 1,
+      "title": "Release dsh-composer-ai v0.5.0",
+      "state": "closed",
+      "updated_at": "2026-12-23T14:09:08Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T14:09:06Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/6",
+      "number": 6,
+      "title": "feat(v18): half-duplex voice engine hardening, thin gateway, PTT controller & F08 spec",
+      "state": "open",
+      "updated_at": "2026-12-23T13:54:13Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/5",
+      "number": 5,
+      "title": "feat(v17): 2D live virtual office, fs.watch & real Agent Worker bridge",
+      "state": "open",
+      "updated_at": "2026-12-23T13:51:23Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/4",
+      "number": 4,
+      "title": "feat(v16): Agent Company OS, F07 spec & latest README sync",
+      "state": "open",
+      "updated_at": "2026-12-23T13:26:12Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/3",
+      "number": 3,
+      "title": "chore(governance): rolling TODO_LANES, archive status.json & remote KB route",
+      "state": "closed",
+      "updated_at": "2026-12-23T13:14:33Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T13:14:33Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/2",
+      "number": 2,
+      "title": "docs(v15): Mengmeng Pet Village decisions, glossary bridge & 5 repo skills",
+      "state": "closed",
+      "updated_at": "2026-12-23T11:08:52Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T11:08:52Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/80",
+      "number": 80,
+      "title": "feat(install): pin expert-thinking-distiller",
+      "state": "closed",
+      "updated_at": "2026-12-23T10:28:37Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T10:28:35Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/79",
+      "number": 79,
+      "title": "feat(eval): explain skill coverage and verify evidence against the tested version",
+      "state": "closed",
+      "updated_at": "2026-12-23T10:24:44Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T10:24:44Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/78",
+      "number": 78,
+      "title": "feat(agents): 收录专家思维萃取器 expert-thinking-distiller",
+      "state": "closed",
+      "updated_at": "2026-12-23T09:45:14Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T09:45:14Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/1",
+      "number": 1,
+      "title": "chore(demos): add 18 categorized offline HTML demos & V6-V9 baselines",
+      "state": "closed",
+      "updated_at": "2026-12-23T05:41:08Z",
+      "pull_request": {
+        "merged_at": "2026-12-23T05:41:08Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/762",
+      "number": 762,
+      "title": "feat(workbench): 团队常用对话、术语与量表接入对齐页【黄】",
+      "state": "open",
+      "updated_at": "2026-12-23T05:32:52Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/757",
+      "number": 757,
+      "title": "docs(reports): 2026-12-22 至 2026-12-23 日报归档【黄】",
+      "state": "open",
+      "updated_at": "2026-12-23T12:32:35Z",
+      "pull_request": {
+        "merged_at": null
       }
     }
   ],

@@ -1043,5 +1043,66 @@
         "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "window": "2026-12-23 00:00 → 2026-12-23 23:30（上海时间）",
+    "summary": "这一天由定时任务在 23:30（上海时间）收口，当天无任务内更新（除本次收口外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 17 条：12 条已合入、5 条仍开放、0 条关闭未合入，分布在 7 个仓库。其中 16 条为快照首次收录，1 条为既有条目更新；prs_raw.json 为 625 条。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海日期 2026-12-23 执行 23:30 定时记录：公开检索 author:yhyu13 且 updated 落在 2026-12-22T16:00:00Z 至 2026-12-23T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+        "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+        "evidence": "公开检索 total_count 与返回条数均为 17，incomplete_results 为 false；16 条新增、1 条既有条目更新，合并后快照共 625 条。"
+      },
+      {
+        "repo": "yhyu13/AgentSkillsVault",
+        "work": "3 条 PR 的最近一次更新落在本日窗口：#78 feat(agents): 收录专家思维萃取器 expert-thinking-distiller（已合入）；#79 feat(eval): explain skill coverage and verify evidence against the tested version（已合入）；#80 feat(install): pin expert-thinking-distiller（已合入）。",
+        "status": "3 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；其中 3 条为快照首次收录，0 条为既有条目更新。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "2 条 PR 的最近一次更新落在本日窗口：#757 docs(reports): 2026-12-22 至 2026-12-23 日报归档【黄】（仍开放）；#762 feat(workbench): 团队常用对话、术语与量表接入对齐页【黄】（仍开放）。",
+        "status": "0 条已合入、2 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；其中 2 条为快照首次收录，0 条为既有条目更新。"
+      },
+      {
+        "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+        "work": "3 条 PR 的最近一次更新落在本日窗口：#10 Add dsh-composer-ai submodule (v0.5.0)（已合入）；#11 Bump dsh-auto-restart submodule (restart controls, status, cancel grace, typing guard)（已合入）；#12 chore: bump dsh-session-minimap to v0.4.0（已合入）。",
+        "status": "3 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；其中 3 条为快照首次收录，0 条为既有条目更新。"
+      },
+      {
+        "repo": "yhyu13/dsh-auto-restart",
+        "work": "1 条 PR 的最近一次更新落在本日窗口：#5 Add human restart controls, live session status, cancel grace and typing guard（已合入）。",
+        "status": "1 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；其中 1 条为快照首次收录，0 条为既有条目更新。"
+      },
+      {
+        "repo": "yhyu13/dsh-composer-ai",
+        "work": "1 条 PR 的最近一次更新落在本日窗口：#1 Release dsh-composer-ai v0.5.0（已合入）。",
+        "status": "1 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；其中 1 条为快照首次收录，0 条为既有条目更新。"
+      },
+      {
+        "repo": "yhyu13/dsh-session-minimap",
+        "work": "1 条 PR 的最近一次更新落在本日窗口：#4 v0.4.0: compact minimap, keyboard cycle, per-session layout and pin（已合入）。",
+        "status": "1 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；其中 0 条为快照首次收录，1 条为既有条目更新。"
+      },
+      {
+        "repo": "yhyu13/pbl-adventure-2027-demo",
+        "work": "6 条 PR 的最近一次更新落在本日窗口：#1 chore(demos): add 18 categorized offline HTML demos & V6-V9 baselines（已合入）；#2 docs(v15): Mengmeng Pet Village decisions, glossary bridge & 5 repo skills（已合入）；#3 chore(governance): rolling TODO_LANES, archive status.json & remote KB route（已合入）；#4 feat(v16): Agent Company OS, F07 spec & latest README sync（仍开放）；#5 feat(v17): 2D live virtual office, fs.watch & real Agent Worker bridge（仍开放）；#6 feat(v18): half-duplex voice engine hardening, thin gateway, PTT controller & F08 spec（仍开放）。",
+        "status": "3 条已合入、3 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；其中 6 条为快照首次收录，0 条为既有条目更新。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+        "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
+      }
+    ]
   }
 ]
