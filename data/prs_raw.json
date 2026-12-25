@@ -1,5 +1,5 @@
 {
-  "total_count": 631,
+  "total_count": 635,
   "incomplete_results": false,
   "items": [
     {
@@ -6310,6 +6310,46 @@
       "updated_at": "2026-12-24T15:48:06Z",
       "pull_request": {
         "merged_at": "2026-12-24T15:48:04Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/771",
+      "number": 771,
+      "title": "docs(reports): 晚报 2026-12-25 20:00 归档【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-25T12:31:07Z",
+      "pull_request": {
+        "merged_at": "2026-12-25T12:21:20Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/10",
+      "number": 10,
+      "title": "docs(decisions): sync D-23..D-28 all-age village & exploration-first",
+      "state": "open",
+      "updated_at": "2026-12-25T09:00:25Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/769",
+      "number": 769,
+      "title": "docs(reports): 中报 2026-12-25 13:00 归档【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-25T05:22:14Z",
+      "pull_request": {
+        "merged_at": "2026-12-25T05:18:17Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/767",
+      "number": 767,
+      "title": "docs(reports): 早报 2026-12-25 07:00 归档【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-24T23:30:46Z",
+      "pull_request": {
+        "merged_at": "2026-12-24T23:22:58Z"
       }
     }
   ],
