@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T15:31:39+00:00",
+  "updatedAt": "2026-12-25T01:01:07+00:00",
   "repo": "yhyu13/agent-work-log",
   "pagesUrl": "https://yhyu13.github.io/agent-work-log/",
   "coverageNote": "每日记录从任务建立日 2026-11-10（上海时间）起。当日 MR 是 yhyu13 名下公开 PR 里、最近一次更新落在这一天的条目，不是本任务单独产生，也不会在每一天重复。早于任务建立的条目只在总表。候选经验不是已批准规则。",
@@ -38,7 +38,7 @@
           "evidence": "本地 build 通过；schema/CLI 43 pass；浏览器 100 passed；首页 entry 294.52 kB，低于 300 kB 预算。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/DreamWeaverOPC1",
@@ -201,7 +201,7 @@
           "evidence": "当时页面 HTTP 200。那份 25 条 PR 是旧快照，这一次已换成更大范围的新快照。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -358,7 +358,7 @@
           "evidence": "本机 CLI 与 sqlite。公开库仍是只读投影。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/yhyu13.github.io",
@@ -509,7 +509,7 @@
           "evidence": "该任务会话在这次补记之前没有新的用户消息。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/wuxia-town",
@@ -954,7 +954,7 @@
           "evidence": "本机 memory.py 已有 search 和 inject。inject 在没有已批准经验时返回空。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -1894,7 +1894,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组；公开库条目数应与新版 latest.json 一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -2078,7 +2078,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组、审批表计数均与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/Hackthon_Aholo_20261107",
@@ -2397,7 +2397,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -2713,7 +2713,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组、审批表计数均与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3050,7 +3050,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组与上一版一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/AgentSkillsVault",
@@ -3294,7 +3294,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3358,7 +3358,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3452,7 +3452,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": []
     },
     {
@@ -3479,7 +3479,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3534,7 +3534,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -3715,7 +3715,7 @@
           "evidence": "只读 sqlite 的 lessons 表状态，无写入；15 条均为 candidate，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3902,7 +3902,7 @@
           "evidence": "lessons 表 15 条，status 全部为 candidate；数据库文件修改时间停在 2026-11-14。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/AgentSkillsVault",
@@ -4218,7 +4218,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -4387,7 +4387,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -4481,7 +4481,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/YuHang_AI_Repo_Vault",
@@ -4674,7 +4674,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后只有 candidate；数据库修改时间为 2026-11-30 19:00:35（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -4801,7 +4801,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后只有 candidate；数据库修改时间为 2026-11-30 19:00:35（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5081,7 +5081,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5100,15 +5100,6 @@
           "url": "https://github.com/yhyu13/dsh-agentos/pull/1",
           "updated_at": "2026-12-14T11:06:17Z",
           "merged_at": "2026-12-14T11:06:17Z"
-        },
-        {
-          "repo": "2471728306yu-droid/agent-sink",
-          "number": 1,
-          "title": "fix(reindex): make the INDEX footer sorts ordinal so two machines stop rewriting each other's ordering",
-          "state": "open",
-          "url": "https://github.com/2471728306yu-droid/agent-sink/pull/1",
-          "updated_at": "2026-12-14T07:55:46Z",
-          "merged_at": null
         }
       ]
     },
@@ -5154,7 +5145,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（本机时区）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5431,7 +5422,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（本机时区）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5591,7 +5582,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5658,7 +5649,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5716,33 +5707,6 @@
         },
         {
           "repo": "yhyu13/PullYourselfUpApp",
-          "number": 719,
-          "title": "feat(prototypes): L4/L5 原型与管家面板文案去黑话与医疗越界词【黄】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/719",
-          "updated_at": "2026-12-18T11:13:01Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 718,
-          "title": "fix(video): 宣传片文案替换——删无出处数字、撤停放域名与版本号、去机制黑话【黄】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/718",
-          "updated_at": "2026-12-18T11:09:37Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 712,
-          "title": "docs(agents): 所有面向人类的文字先过 humanize（中文优先 humanizer-zh）【黄】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/712",
-          "updated_at": "2026-12-18T11:09:36Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
           "number": 720,
           "title": "docs(reports): 经理AI 补 2026-12-18 本人节【绿】",
           "state": "merged",
@@ -5767,15 +5731,6 @@
           "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/716",
           "updated_at": "2026-12-18T10:07:50Z",
           "merged_at": "2026-12-18T10:07:50Z"
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 710,
-          "title": "feat(office): port local team office UI with Pull Up roster【黄】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/710",
-          "updated_at": "2026-12-18T05:01:35Z",
-          "merged_at": null
         },
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5824,53 +5779,8 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 727,
-          "title": "docs(reports): 营销AI 补 12-16 / 12-17 / 12-18 本人节并订正「十秒」过期表述【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/727",
-          "updated_at": "2026-12-19T05:20:17Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 733,
-          "title": "fix(test): admin-api 单测改用隔离库，连跑两次都退 0【黄】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/733",
-          "updated_at": "2026-12-19T05:06:48Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 734,
-          "title": "fix(test): pr-grade 用例在 WSL bash 下真跑通（相对路径 + WSLENV 转发）【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/734",
-          "updated_at": "2026-12-19T05:01:52Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 730,
-          "title": "fix(test): sync-dev 用例在本机 Windows/WSL 下真跑通（相对 origin / 相对 bash 参数 / 清理重试）【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/730",
-          "updated_at": "2026-12-19T05:01:47Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 737,
-          "title": "docs(testing): L4 发布回归检查单入库（只加该文件）【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/737",
-          "updated_at": "2026-12-19T05:02:04Z",
-          "merged_at": null
-        },
         {
           "repo": "yhyu13/AgentSkillsVault",
           "number": 72,
@@ -5891,42 +5801,6 @@
         },
         {
           "repo": "yhyu13/PullYourselfUpApp",
-          "number": 749,
-          "title": "docs(journey): 经理补 2026-12-19 当天节【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/749",
-          "updated_at": "2026-12-19T11:03:59Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 748,
-          "title": "docs(journey): 测试AI 2026-12-19 当日节（四张 PR 重基 + 自报更正）【黄】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/748",
-          "updated_at": "2026-12-19T11:08:15Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 745,
-          "title": "docs(reports): 经理本人页补 2026-12-19 days[] 与 now/decide 现态【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/745",
-          "updated_at": "2026-12-19T00:03:41Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 743,
-          "title": "docs(reports): 全栈本人页补 12-19 days[] 与 now tab 现态，订正 12-18 合入口径【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/743",
-          "updated_at": "2026-12-19T00:08:13Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
           "number": 742,
           "title": "docs(reports): 产品AI 补 2026-12-19 本人节与当日 journey【绿】",
           "state": "merged",
@@ -5942,15 +5816,6 @@
           "url": "https://github.com/ailiaixue/pbl/pull/349",
           "updated_at": "2026-12-18T23:01:35Z",
           "merged_at": "2026-12-18T23:01:35Z"
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 739,
-          "title": "fix(app): 晨间链播报第 9 段越界——chainStepName 补收尾守卫，收束段可达且 finishRun 触发【黄】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/739",
-          "updated_at": "2026-12-19T00:02:38Z",
-          "merged_at": null
         }
       ]
     },
@@ -6032,7 +5897,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -6041,42 +5906,6 @@
           "state": "open",
           "url": "https://github.com/ailiaixue/pbl/pull/343",
           "updated_at": "2026-12-20T03:50:11Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 723,
-          "title": "docs(reports): 晚报 2026-12-18 20:00 归档【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/723",
-          "updated_at": "2026-12-20T03:56:27Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 747,
-          "title": "docs(reports): 中报 2026-12-19 13:00 归档【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/747",
-          "updated_at": "2026-12-20T03:56:31Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 744,
-          "title": "docs(reports): 早报 2026-12-19 07:00 归档【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/744",
-          "updated_at": "2026-12-20T03:56:29Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/AgentSkillsVault",
-          "number": 68,
-          "title": "Support macOS and Linux in the skill store sync",
-          "state": "open",
-          "url": "https://github.com/yhyu13/AgentSkillsVault/pull/68",
-          "updated_at": "2026-12-20T03:13:54Z",
           "merged_at": null
         },
         {
@@ -6143,15 +5972,6 @@
           "merged_at": "2026-12-19T17:43:44Z"
         },
         {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 753,
-          "title": "docs(reports): 归档收口 #723/#744/#747 + 2026-12-20 早报【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/753",
-          "updated_at": "2026-12-20T03:52:46Z",
-          "merged_at": null
-        },
-        {
           "repo": "yhyu13/YuHang_AI_Repo_Vault",
           "number": 18,
           "title": "fix(prompt): remove pstack local paths and clarify macOS pwsh",
@@ -6167,15 +5987,6 @@
           "state": "open",
           "url": "https://github.com/ailiaixue/pbl/pull/354",
           "updated_at": "2026-12-20T04:43:17Z",
-          "merged_at": null
-        },
-        {
-          "repo": "yhyu13/PullYourselfUpApp",
-          "number": 755,
-          "title": "docs(reports): 中报 2026-12-20 13:00 归档【绿】",
-          "state": "open",
-          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/755",
-          "updated_at": "2026-12-20T05:09:05Z",
           "merged_at": null
         },
         {
@@ -6366,7 +6177,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/YuHang_AI_Repo_Vault",
@@ -6409,7 +6220,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
@@ -6491,7 +6302,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-23T15:31:39+00:00",
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
       "mrs": [
         {
           "repo": "yhyu13/dsh-session-minimap",
@@ -6546,15 +6357,6 @@
           "url": "https://github.com/yhyu13/dsh-composer-ai/pull/1",
           "updated_at": "2026-12-23T14:09:08Z",
           "merged_at": "2026-12-23T14:09:06Z"
-        },
-        {
-          "repo": "yhyu13/pbl-adventure-2027-demo",
-          "number": 6,
-          "title": "feat(v18): half-duplex voice engine hardening, thin gateway, PTT controller & F08 spec",
-          "state": "open",
-          "url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/6",
-          "updated_at": "2026-12-23T13:54:13Z",
-          "merged_at": null
         },
         {
           "repo": "yhyu13/pbl-adventure-2027-demo",
@@ -6627,24 +6429,334 @@
           "url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/1",
           "updated_at": "2026-12-23T05:41:08Z",
           "merged_at": "2026-12-23T05:41:08Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "window": "2026-12-24 00:00 → 2026-12-24 23:59（上海时间，次日 09:00 补偿）",
+      "summary": "补偿记录：前一晚 23:30 的定时记录未成功写入，本条由次日 09:00 补偿轮补写。当天没有其他任务内可核实的更新（除本补偿轮补写外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 30 条：30 条已合入、0 条仍开放、0 条关闭未合入，分布在 6 个仓库（yhyu13/PullYourselfUpApp 21 条、yhyu13/pbl-adventure-2027-demo 3 条、yhyu13/AgentSkillsVault 3 条、2471728306yu-droid/agent-sink 1 条、yhyu13/dsh-path-links 1 条、yhyu13/YuHang-DSH-Plugin-Repo 1 条）。其中 6 条为快照首次收录，24 条为既有条目更新；prs_raw.json 从 625 增至 631。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+      "items": [
+        {
+          "repo": "yhyu13/agent-work-log",
+          "work": "按上海日期 2026-12-24 执行 09:00 补偿记录：公开检索 author:yhyu13 且 updated 落在 2026-12-23T16:00:00Z 至 2026-12-24T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+          "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+          "evidence": "公开检索 total_count 与返回条数均为 30，incomplete_results 为 false；6 条新增、24 条既有条目更新，合并后快照共 631 条。"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "work": "21 条 PR 在今天更新且全部已合入，此前均为开放状态，按“只挂最近一次更新日”的规则从 12-18 至 12-23 的各自日期改挂本日：#762 团队常用对话、术语与量表接入对齐页；#719 L4/L5 原型与管家面板文案去黑话与医疗越界词；#730 sync-dev 用例在本机 Windows/WSL 下真跑通；#734 pr-grade 用例在 WSL bash 下真跑通；#733 admin-api 单测改用隔离库；#739 晨间链播报第 9 段越界修复；#718 宣传片文案替换，删无出处数字并去机制黑话；#710 本地团队办公室 UI 移植；#712 规定所有面向人类的文字先过 humanize；#737 L4 发布回归检查单入库；#748、#749、#745、#743、#727 为测试、经理、全栈、营销等角色的 12-19 当日节与本人页补录；#753、#747、#723、#744、#755、#757 为 12-18 至 12-24 的早报、中报、晚报归档。",
+          "status": "21 条全部已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；21 条均为既有快照条目更新（此前 state 为 open），merged_at 均非空。"
+        },
+        {
+          "repo": "yhyu13/pbl-adventure-2027-demo",
+          "work": "3 条 PR 在今天更新且全部已合入：#9 feat(collab): 3-role owner contract, BLUF report tool, decision-packet skill & panel bar；#8 docs(agents): V15-V18 pro glossary matrix & 7-role expert agent group playbook；#6 feat(v18): half-duplex voice engine hardening, thin gateway, PTT controller & F08 spec。",
+          "status": "3 条已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "#8、#9 为快照首次收录；#6 此前为 open（12-23 记录），本日合入后改挂本日；3 条 merged_at 均非空。"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "work": "3 条 PR 在今天更新且全部已合入：#81 feat(eval): separate static scores from tested results and export expert decision cards；#65 chore(repo): 移除空模板 submodule 与空索引 JSON；#68 Support macOS and Linux in the skill store sync。",
+          "status": "3 条已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "#81、#65 为快照首次收录；#68 此前为 open（12-20 记录），本日合入后改挂本日；3 条 merged_at 均非空。"
+        },
+        {
+          "repo": "yhyu13/dsh-path-links",
+          "work": "#2 Support fil[local path] URLs and markdown file links (v0.2.4)，已合入。",
+          "status": "已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "state 为 closed 且 pull_request.merged_at 非空；为快照首次收录。"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "work": "#14 Bump dsh-path-links submodule to v0.2.4 (fil[local path] links)，已合入。",
+          "status": "已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "state 为 closed 且 pull_request.merged_at 非空；为快照首次收录。"
+        },
+        {
+          "repo": "2471728306yu-droid/agent-sink",
+          "work": "#1 调整索引尾部序号排序，避免两台机器反复改写顺序，本日合入。",
+          "status": "已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "state 为 closed 且 pull_request.merged_at 非空；此前为 open（12-14 记录），本日合入后改挂本日。"
+        },
+        {
+          "repo": "UnifiedAgentMemory",
+          "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+          "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+          "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
+        }
+      ],
+      "recordUpdatedAt": "2026-12-25T01:01:07+00:00",
+      "mrs": [
+        {
+          "repo": "2471728306yu-droid/agent-sink",
+          "number": 1,
+          "title": "fix(reindex): make the INDEX footer sorts ordinal so two machines stop rewriting each other's ordering",
+          "state": "merged",
+          "url": "https://github.com/2471728306yu-droid/agent-sink/pull/1",
+          "updated_at": "2026-12-24T12:59:28Z",
+          "merged_at": "2026-12-24T12:59:28Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 727,
+          "title": "docs(reports): 营销AI 补 12-16 / 12-17 / 12-18 本人节并订正「十秒」过期表述【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/727",
+          "updated_at": "2026-12-24T14:42:48Z",
+          "merged_at": "2026-12-24T14:42:48Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 733,
+          "title": "fix(test): admin-api 单测改用隔离库，连跑两次都退 0【黄】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/733",
+          "updated_at": "2026-12-24T14:20:51Z",
+          "merged_at": "2026-12-24T14:20:50Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 734,
+          "title": "fix(test): pr-grade 用例在 WSL bash 下真跑通（相对路径 + WSLENV 转发）【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/734",
+          "updated_at": "2026-12-24T14:16:38Z",
+          "merged_at": "2026-12-24T14:16:38Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 730,
+          "title": "fix(test): sync-dev 用例在本机 Windows/WSL 下真跑通（相对 origin / 相对 bash 参数 / 清理重试）【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/730",
+          "updated_at": "2026-12-24T14:12:29Z",
+          "merged_at": "2026-12-24T14:12:29Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 737,
+          "title": "docs(testing): L4 发布回归检查单入库（只加该文件）【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/737",
+          "updated_at": "2026-12-24T14:50:32Z",
+          "merged_at": "2026-12-24T14:50:32Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 723,
+          "title": "docs(reports): 晚报 2026-12-18 20:00 归档【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/723",
+          "updated_at": "2026-12-24T15:10:47Z",
+          "merged_at": "2026-12-24T15:10:47Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 719,
+          "title": "feat(prototypes): L4/L5 原型与管家面板文案去黑话与医疗越界词【黄】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/719",
+          "updated_at": "2026-12-24T14:08:11Z",
+          "merged_at": "2026-12-24T14:08:11Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 718,
+          "title": "fix(video): 宣传片文案替换——删无出处数字、撤停放域名与版本号、去机制黑话【黄】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/718",
+          "updated_at": "2026-12-24T14:32:43Z",
+          "merged_at": "2026-12-24T14:32:42Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 712,
+          "title": "docs(agents): 所有面向人类的文字先过 humanize（中文优先 humanizer-zh）【黄】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/712",
+          "updated_at": "2026-12-24T15:07:24Z",
+          "merged_at": "2026-12-24T15:07:24Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 710,
+          "title": "feat(office): port local team office UI with Pull Up roster【黄】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/710",
+          "updated_at": "2026-12-24T14:46:49Z",
+          "merged_at": "2026-12-24T14:46:49Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 749,
+          "title": "docs(journey): 经理补 2026-12-19 当天节【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/749",
+          "updated_at": "2026-12-24T14:54:13Z",
+          "merged_at": "2026-12-24T14:54:12Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 748,
+          "title": "docs(journey): 测试AI 2026-12-19 当日节（四张 PR 重基 + 自报更正）【黄】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/748",
+          "updated_at": "2026-12-24T14:39:26Z",
+          "merged_at": "2026-12-24T14:39:26Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 747,
+          "title": "docs(reports): 中报 2026-12-19 13:00 归档【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/747",
+          "updated_at": "2026-12-24T15:10:47Z",
+          "merged_at": "2026-12-24T15:10:47Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 745,
+          "title": "docs(reports): 经理本人页补 2026-12-19 days[] 与 now/decide 现态【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/745",
+          "updated_at": "2026-12-24T14:59:05Z",
+          "merged_at": "2026-12-24T14:59:05Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 744,
+          "title": "docs(reports): 早报 2026-12-19 07:00 归档【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/744",
+          "updated_at": "2026-12-24T15:10:47Z",
+          "merged_at": "2026-12-24T15:10:47Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 743,
+          "title": "docs(reports): 全栈本人页补 12-19 days[] 与 now tab 现态，订正 12-18 合入口径【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/743",
+          "updated_at": "2026-12-24T15:03:44Z",
+          "merged_at": "2026-12-24T15:03:44Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 739,
+          "title": "fix(app): 晨间链播报第 9 段越界——chainStepName 补收尾守卫，收束段可达且 finishRun 触发【黄】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/739",
+          "updated_at": "2026-12-24T14:26:11Z",
+          "merged_at": "2026-12-24T14:26:10Z"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "number": 68,
+          "title": "Support macOS and Linux in the skill store sync",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/AgentSkillsVault/pull/68",
+          "updated_at": "2026-12-24T13:04:08Z",
+          "merged_at": "2026-12-24T13:04:04Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 753,
+          "title": "docs(reports): 归档收口 #723/#744/#747 + 2026-12-20 早报【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/753",
+          "updated_at": "2026-12-24T15:10:45Z",
+          "merged_at": "2026-12-24T15:10:45Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 755,
+          "title": "docs(reports): 中报 2026-12-20 13:00 归档【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/755",
+          "updated_at": "2026-12-24T15:14:43Z",
+          "merged_at": "2026-12-24T15:14:43Z"
+        },
+        {
+          "repo": "yhyu13/pbl-adventure-2027-demo",
+          "number": 6,
+          "title": "feat(v18): half-duplex voice engine hardening, thin gateway, PTT controller & F08 spec",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/6",
+          "updated_at": "2026-12-23T16:38:28Z",
+          "merged_at": "2026-12-23T16:38:28Z"
         },
         {
           "repo": "yhyu13/PullYourselfUpApp",
           "number": 762,
           "title": "feat(workbench): 团队常用对话、术语与量表接入对齐页【黄】",
-          "state": "open",
+          "state": "merged",
           "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/762",
-          "updated_at": "2026-12-23T05:32:52Z",
-          "merged_at": null
+          "updated_at": "2026-12-24T14:03:20Z",
+          "merged_at": "2026-12-24T14:03:19Z"
         },
         {
           "repo": "yhyu13/PullYourselfUpApp",
           "number": 757,
-          "title": "docs(reports): 2026-12-22 至 2026-12-23 日报归档【黄】",
-          "state": "open",
+          "title": "docs(reports): 2026-12-22 至 2026-12-24 日报归档【黄】",
+          "state": "merged",
           "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/757",
-          "updated_at": "2026-12-23T12:32:35Z",
-          "merged_at": null
+          "updated_at": "2026-12-24T15:19:05Z",
+          "merged_at": "2026-12-24T15:19:05Z"
+        },
+        {
+          "repo": "yhyu13/pbl-adventure-2027-demo",
+          "number": 9,
+          "title": "feat(collab): 3-role owner contract, BLUF report tool, decision-packet skill & panel bar",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/9",
+          "updated_at": "2026-12-23T16:38:19Z",
+          "merged_at": "2026-12-23T16:38:19Z"
+        },
+        {
+          "repo": "yhyu13/pbl-adventure-2027-demo",
+          "number": 8,
+          "title": "docs(agents): V15-V18 pro glossary matrix & 7-role expert agent group playbook",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/8",
+          "updated_at": "2026-12-23T16:38:24Z",
+          "merged_at": "2026-12-23T16:38:24Z"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "number": 81,
+          "title": "feat(eval): separate static scores from tested results and export expert decision cards",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/AgentSkillsVault/pull/81",
+          "updated_at": "2026-12-24T06:04:51Z",
+          "merged_at": "2026-12-24T06:04:51Z"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "number": 65,
+          "title": "chore(repo): 移除空模板 submodule 与空索引 JSON",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/AgentSkillsVault/pull/65",
+          "updated_at": "2026-12-24T13:03:11Z",
+          "merged_at": "2026-12-24T13:03:07Z"
+        },
+        {
+          "repo": "yhyu13/dsh-path-links",
+          "number": 2,
+          "title": "Support fil[local path] URLs and markdown file links (v0.2.4)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-path-links/pull/2",
+          "updated_at": "2026-12-24T15:47:42Z",
+          "merged_at": "2026-12-24T15:47:41Z"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 14,
+          "title": "Bump dsh-path-links submodule to v0.2.4 (fil[local path] links)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/14",
+          "updated_at": "2026-12-24T15:48:06Z",
+          "merged_at": "2026-12-24T15:48:04Z"
         }
       ]
     }
@@ -11190,10 +11302,10 @@
       "repo": "2471728306yu-droid/agent-sink",
       "number": 1,
       "title": "fix(reindex): make the INDEX footer sorts ordinal so two machines stop rewriting each other's ordering",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/2471728306yu-droid/agent-sink/pull/1",
-      "updated_at": "2026-12-14T07:55:46Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T12:59:28Z",
+      "merged_at": "2026-12-24T12:59:28Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
@@ -11568,10 +11680,10 @@
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 727,
       "title": "docs(reports): 营销AI 补 12-16 / 12-17 / 12-18 本人节并订正「十秒」过期表述【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/727",
-      "updated_at": "2026-12-19T05:20:17Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:42:48Z",
+      "merged_at": "2026-12-24T14:42:48Z"
     },
     {
       "repo": "ailiaixue/pbl",
@@ -11586,37 +11698,37 @@
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 733,
       "title": "fix(test): admin-api 单测改用隔离库，连跑两次都退 0【黄】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/733",
-      "updated_at": "2026-12-19T05:06:48Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:20:51Z",
+      "merged_at": "2026-12-24T14:20:50Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 734,
       "title": "fix(test): pr-grade 用例在 WSL bash 下真跑通（相对路径 + WSLENV 转发）【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/734",
-      "updated_at": "2026-12-19T05:01:52Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:16:38Z",
+      "merged_at": "2026-12-24T14:16:38Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 730,
       "title": "fix(test): sync-dev 用例在本机 Windows/WSL 下真跑通（相对 origin / 相对 bash 参数 / 清理重试）【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/730",
-      "updated_at": "2026-12-19T05:01:47Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:12:29Z",
+      "merged_at": "2026-12-24T14:12:29Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 737,
       "title": "docs(testing): L4 发布回归检查单入库（只加该文件）【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/737",
-      "updated_at": "2026-12-19T05:02:04Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:50:32Z",
+      "merged_at": "2026-12-24T14:50:32Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
@@ -11640,10 +11752,10 @@
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 723,
       "title": "docs(reports): 晚报 2026-12-18 20:00 归档【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/723",
-      "updated_at": "2026-12-20T03:56:27Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T15:10:47Z",
+      "merged_at": "2026-12-24T15:10:47Z"
     },
     {
       "repo": "ailiaixue/pbl",
@@ -11658,28 +11770,28 @@
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 719,
       "title": "feat(prototypes): L4/L5 原型与管家面板文案去黑话与医疗越界词【黄】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/719",
-      "updated_at": "2026-12-18T11:13:01Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:08:11Z",
+      "merged_at": "2026-12-24T14:08:11Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 718,
       "title": "fix(video): 宣传片文案替换——删无出处数字、撤停放域名与版本号、去机制黑话【黄】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/718",
-      "updated_at": "2026-12-18T11:09:37Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:32:43Z",
+      "merged_at": "2026-12-24T14:32:42Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 712,
       "title": "docs(agents): 所有面向人类的文字先过 humanize（中文优先 humanizer-zh）【黄】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/712",
-      "updated_at": "2026-12-18T11:09:36Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T15:07:24Z",
+      "merged_at": "2026-12-24T15:07:24Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
@@ -11712,10 +11824,10 @@
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 710,
       "title": "feat(office): port local team office UI with Pull Up roster【黄】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/710",
-      "updated_at": "2026-12-18T05:01:35Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:46:49Z",
+      "merged_at": "2026-12-24T14:46:49Z"
     },
     {
       "repo": "yhyu13/YuHang_AI_Repo_Vault",
@@ -11757,55 +11869,55 @@
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 749,
       "title": "docs(journey): 经理补 2026-12-19 当天节【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/749",
-      "updated_at": "2026-12-19T11:03:59Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:54:13Z",
+      "merged_at": "2026-12-24T14:54:12Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 748,
       "title": "docs(journey): 测试AI 2026-12-19 当日节（四张 PR 重基 + 自报更正）【黄】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/748",
-      "updated_at": "2026-12-19T11:08:15Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:39:26Z",
+      "merged_at": "2026-12-24T14:39:26Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 747,
       "title": "docs(reports): 中报 2026-12-19 13:00 归档【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/747",
-      "updated_at": "2026-12-20T03:56:31Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T15:10:47Z",
+      "merged_at": "2026-12-24T15:10:47Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 745,
       "title": "docs(reports): 经理本人页补 2026-12-19 days[] 与 now/decide 现态【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/745",
-      "updated_at": "2026-12-19T00:03:41Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:59:05Z",
+      "merged_at": "2026-12-24T14:59:05Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 744,
       "title": "docs(reports): 早报 2026-12-19 07:00 归档【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/744",
-      "updated_at": "2026-12-20T03:56:29Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T15:10:47Z",
+      "merged_at": "2026-12-24T15:10:47Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 743,
       "title": "docs(reports): 全栈本人页补 12-19 days[] 与 now tab 现态，订正 12-18 合入口径【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/743",
-      "updated_at": "2026-12-19T00:08:13Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T15:03:44Z",
+      "merged_at": "2026-12-24T15:03:44Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
@@ -11829,19 +11941,19 @@
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 739,
       "title": "fix(app): 晨间链播报第 9 段越界——chainStepName 补收尾守卫，收束段可达且 finishRun 触发【黄】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/739",
-      "updated_at": "2026-12-19T00:02:38Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:26:11Z",
+      "merged_at": "2026-12-24T14:26:10Z"
     },
     {
       "repo": "yhyu13/AgentSkillsVault",
       "number": 68,
       "title": "Support macOS and Linux in the skill store sync",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/AgentSkillsVault/pull/68",
-      "updated_at": "2026-12-20T03:13:54Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T13:04:08Z",
+      "merged_at": "2026-12-24T13:04:04Z"
     },
     {
       "repo": "yhyu13/AgentSkillsVault",
@@ -11910,10 +12022,10 @@
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 753,
       "title": "docs(reports): 归档收口 #723/#744/#747 + 2026-12-20 早报【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/753",
-      "updated_at": "2026-12-20T03:52:46Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T15:10:45Z",
+      "merged_at": "2026-12-24T15:10:45Z"
     },
     {
       "repo": "yhyu13/YuHang_AI_Repo_Vault",
@@ -11937,10 +12049,10 @@
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 755,
       "title": "docs(reports): 中报 2026-12-20 13:00 归档【绿】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/755",
-      "updated_at": "2026-12-20T05:09:05Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T15:14:43Z",
+      "merged_at": "2026-12-24T15:14:43Z"
     },
     {
       "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
@@ -12180,10 +12292,10 @@
       "repo": "yhyu13/pbl-adventure-2027-demo",
       "number": 6,
       "title": "feat(v18): half-duplex voice engine hardening, thin gateway, PTT controller & F08 spec",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/6",
-      "updated_at": "2026-12-23T13:54:13Z",
-      "merged_at": null
+      "updated_at": "2026-12-23T16:38:28Z",
+      "merged_at": "2026-12-23T16:38:28Z"
     },
     {
       "repo": "yhyu13/pbl-adventure-2027-demo",
@@ -12261,19 +12373,73 @@
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 762,
       "title": "feat(workbench): 团队常用对话、术语与量表接入对齐页【黄】",
-      "state": "open",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/762",
-      "updated_at": "2026-12-23T05:32:52Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T14:03:20Z",
+      "merged_at": "2026-12-24T14:03:19Z"
     },
     {
       "repo": "yhyu13/PullYourselfUpApp",
       "number": 757,
-      "title": "docs(reports): 2026-12-22 至 2026-12-23 日报归档【黄】",
-      "state": "open",
+      "title": "docs(reports): 2026-12-22 至 2026-12-24 日报归档【黄】",
+      "state": "merged",
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/757",
-      "updated_at": "2026-12-23T12:32:35Z",
-      "merged_at": null
+      "updated_at": "2026-12-24T15:19:05Z",
+      "merged_at": "2026-12-24T15:19:05Z"
+    },
+    {
+      "repo": "yhyu13/pbl-adventure-2027-demo",
+      "number": 9,
+      "title": "feat(collab): 3-role owner contract, BLUF report tool, decision-packet skill & panel bar",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/9",
+      "updated_at": "2026-12-23T16:38:19Z",
+      "merged_at": "2026-12-23T16:38:19Z"
+    },
+    {
+      "repo": "yhyu13/pbl-adventure-2027-demo",
+      "number": 8,
+      "title": "docs(agents): V15-V18 pro glossary matrix & 7-role expert agent group playbook",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/pbl-adventure-2027-demo/pull/8",
+      "updated_at": "2026-12-23T16:38:24Z",
+      "merged_at": "2026-12-23T16:38:24Z"
+    },
+    {
+      "repo": "yhyu13/AgentSkillsVault",
+      "number": 81,
+      "title": "feat(eval): separate static scores from tested results and export expert decision cards",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/AgentSkillsVault/pull/81",
+      "updated_at": "2026-12-24T06:04:51Z",
+      "merged_at": "2026-12-24T06:04:51Z"
+    },
+    {
+      "repo": "yhyu13/AgentSkillsVault",
+      "number": 65,
+      "title": "chore(repo): 移除空模板 submodule 与空索引 JSON",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/AgentSkillsVault/pull/65",
+      "updated_at": "2026-12-24T13:03:11Z",
+      "merged_at": "2026-12-24T13:03:07Z"
+    },
+    {
+      "repo": "yhyu13/dsh-path-links",
+      "number": 2,
+      "title": "Support fil[local path] URLs and markdown file links (v0.2.4)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-path-links/pull/2",
+      "updated_at": "2026-12-24T15:47:42Z",
+      "merged_at": "2026-12-24T15:47:41Z"
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 14,
+      "title": "Bump dsh-path-links submodule to v0.2.4 (fil[local path] links)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/14",
+      "updated_at": "2026-12-24T15:48:06Z",
+      "merged_at": "2026-12-24T15:48:04Z"
     }
   ],
   "lessons": [

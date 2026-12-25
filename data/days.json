@@ -1104,5 +1104,60 @@
         "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "window": "2026-12-24 00:00 → 2026-12-24 23:59（上海时间，次日 09:00 补偿）",
+    "summary": "补偿记录：前一晚 23:30 的定时记录未成功写入，本条由次日 09:00 补偿轮补写。当天没有其他任务内可核实的更新（除本补偿轮补写外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 30 条：30 条已合入、0 条仍开放、0 条关闭未合入，分布在 6 个仓库（yhyu13/PullYourselfUpApp 21 条、yhyu13/pbl-adventure-2027-demo 3 条、yhyu13/AgentSkillsVault 3 条、2471728306yu-droid/agent-sink 1 条、yhyu13/dsh-path-links 1 条、yhyu13/YuHang-DSH-Plugin-Repo 1 条）。其中 6 条为快照首次收录，24 条为既有条目更新；prs_raw.json 从 625 增至 631。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海日期 2026-12-24 执行 09:00 补偿记录：公开检索 author:yhyu13 且 updated 落在 2026-12-23T16:00:00Z 至 2026-12-24T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+        "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+        "evidence": "公开检索 total_count 与返回条数均为 30，incomplete_results 为 false；6 条新增、24 条既有条目更新，合并后快照共 631 条。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "21 条 PR 在今天更新且全部已合入，此前均为开放状态，按“只挂最近一次更新日”的规则从 12-18 至 12-23 的各自日期改挂本日：#762 团队常用对话、术语与量表接入对齐页；#719 L4/L5 原型与管家面板文案去黑话与医疗越界词；#730 sync-dev 用例在本机 Windows/WSL 下真跑通；#734 pr-grade 用例在 WSL bash 下真跑通；#733 admin-api 单测改用隔离库；#739 晨间链播报第 9 段越界修复；#718 宣传片文案替换，删无出处数字并去机制黑话；#710 本地团队办公室 UI 移植；#712 规定所有面向人类的文字先过 humanize；#737 L4 发布回归检查单入库；#748、#749、#745、#743、#727 为测试、经理、全栈、营销等角色的 12-19 当日节与本人页补录；#753、#747、#723、#744、#755、#757 为 12-18 至 12-24 的早报、中报、晚报归档。",
+        "status": "21 条全部已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；21 条均为既有快照条目更新（此前 state 为 open），merged_at 均非空。"
+      },
+      {
+        "repo": "yhyu13/pbl-adventure-2027-demo",
+        "work": "3 条 PR 在今天更新且全部已合入：#9 feat(collab): 3-role owner contract, BLUF report tool, decision-packet skill & panel bar；#8 docs(agents): V15-V18 pro glossary matrix & 7-role expert agent group playbook；#6 feat(v18): half-duplex voice engine hardening, thin gateway, PTT controller & F08 spec。",
+        "status": "3 条已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "#8、#9 为快照首次收录；#6 此前为 open（12-23 记录），本日合入后改挂本日；3 条 merged_at 均非空。"
+      },
+      {
+        "repo": "yhyu13/AgentSkillsVault",
+        "work": "3 条 PR 在今天更新且全部已合入：#81 feat(eval): separate static scores from tested results and export expert decision cards；#65 chore(repo): 移除空模板 submodule 与空索引 JSON；#68 Support macOS and Linux in the skill store sync。",
+        "status": "3 条已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "#81、#65 为快照首次收录；#68 此前为 open（12-20 记录），本日合入后改挂本日；3 条 merged_at 均非空。"
+      },
+      {
+        "repo": "yhyu13/dsh-path-links",
+        "work": "#2 Support file:// URLs and markdown file links (v0.2.4)，已合入。",
+        "status": "已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "state 为 closed 且 pull_request.merged_at 非空；为快照首次收录。"
+      },
+      {
+        "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+        "work": "#14 Bump dsh-path-links submodule to v0.2.4 (file:// links)，已合入。",
+        "status": "已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "state 为 closed 且 pull_request.merged_at 非空；为快照首次收录。"
+      },
+      {
+        "repo": "2471728306yu-droid/agent-sink",
+        "work": "#1 调整索引尾部序号排序，避免两台机器反复改写顺序，本日合入。",
+        "status": "已合入；只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "state 为 closed 且 pull_request.merged_at 非空；此前为 open（12-14 记录），本日合入后改挂本日。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+        "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
+      }
+    ]
   }
 ]
