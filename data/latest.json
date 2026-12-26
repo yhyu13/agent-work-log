@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T15:31:33+00:00",
+  "updatedAt": "2026-12-26T15:32:29+00:00",
   "repo": "yhyu13/agent-work-log",
   "pagesUrl": "https://yhyu13.github.io/agent-work-log/",
   "coverageNote": "每日记录从任务建立日 2026-11-10（上海时间）起。当日 MR 是 yhyu13 名下公开 PR 里、最近一次更新落在这一天的条目，不是本任务单独产生，也不会在每一天重复。早于任务建立的条目只在总表。候选经验不是已批准规则。",
@@ -38,7 +38,7 @@
           "evidence": "本地 build 通过；schema/CLI 43 pass；浏览器 100 passed；首页 entry 294.52 kB，低于 300 kB 预算。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/DreamWeaverOPC1",
@@ -201,7 +201,7 @@
           "evidence": "当时页面 HTTP 200。那份 25 条 PR 是旧快照，这一次已换成更大范围的新快照。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -358,7 +358,7 @@
           "evidence": "本机 CLI 与 sqlite。公开库仍是只读投影。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/yhyu13.github.io",
@@ -509,7 +509,7 @@
           "evidence": "该任务会话在这次补记之前没有新的用户消息。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/wuxia-town",
@@ -954,7 +954,7 @@
           "evidence": "本机 memory.py 已有 search 和 inject。inject 在没有已批准经验时返回空。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -1894,7 +1894,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组；公开库条目数应与新版 latest.json 一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -2078,7 +2078,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组、审批表计数均与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/Hackthon_Aholo_20261107",
@@ -2397,7 +2397,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -2713,7 +2713,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组、审批表计数均与上一版一致。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3050,7 +3050,7 @@
           "evidence": "本机 sqlite 的 lessons 计数与状态分组与上一版一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/AgentSkillsVault",
@@ -3294,7 +3294,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3358,7 +3358,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3452,7 +3452,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": []
     },
     {
@@ -3479,7 +3479,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3534,7 +3534,7 @@
           "evidence": "只读 sqlite 的 lessons 计数与状态分组和上一轮一致，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -3715,7 +3715,7 @@
           "evidence": "只读 sqlite 的 lessons 表状态，无写入；15 条均为 candidate，文件修改时间未变。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -3902,7 +3902,7 @@
           "evidence": "lessons 表 15 条，status 全部为 candidate；数据库文件修改时间停在 2026-11-14。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/AgentSkillsVault",
@@ -4218,7 +4218,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -4387,7 +4387,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -4481,7 +4481,7 @@
           "evidence": "lessons 表计数 16，status 去重后只有 candidate。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/YuHang_AI_Repo_Vault",
@@ -4674,7 +4674,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后只有 candidate；数据库修改时间为 2026-11-30 19:00:35（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -4801,7 +4801,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后只有 candidate；数据库修改时间为 2026-11-30 19:00:35（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5081,7 +5081,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5145,7 +5145,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（本机时区）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5422,7 +5422,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（本机时区）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5582,7 +5582,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -5649,7 +5649,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 [candidate]；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -5779,7 +5779,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/AgentSkillsVault",
@@ -5897,7 +5897,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "ailiaixue/pbl",
@@ -6177,7 +6177,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/YuHang_AI_Repo_Vault",
@@ -6220,7 +6220,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
@@ -6302,7 +6302,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/dsh-session-minimap",
@@ -6486,7 +6486,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "2471728306yu-droid/agent-sink",
@@ -6790,7 +6790,7 @@
           "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
         }
       ],
-      "recordUpdatedAt": "2026-12-25T15:31:33+00:00",
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
       "mrs": [
         {
           "repo": "yhyu13/PullYourselfUpApp",
@@ -6827,6 +6827,322 @@
           "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/767",
           "updated_at": "2026-12-24T23:30:46Z",
           "merged_at": "2026-12-24T23:22:58Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "window": "2026-12-26 00:00 → 2026-12-26 23:30（上海时间）",
+      "summary": "这一天由定时任务在 23:30（上海时间）收口，当天无任务内更新（除本次收口外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 28 条：25 条已合入、3 条仍开放、0 条关闭未合入，分布在 7 个仓库（yhyu13/yh_tomato_clock_home 3 条、yhyu13/YuHang-DSH-Plugin-Repo 3 条、yhyu13/dsh-auto-restart 3 条、yhyu13/PullYourselfUpApp 16 条、yhyu13/yh_tomato_clock 1 条、yhyu13/yhyu13.github.io 1 条、yhyu13/AgentSkillsVault 1 条）。28 条均为快照首次收录，prs_raw.json 从 635 增至 663。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+      "items": [
+        {
+          "repo": "yhyu13/agent-work-log",
+          "work": "按上海日期 2026-12-26 执行 23:30 定时记录：公开检索 author:yhyu13 且 updated 落在 2026-12-25T16:00:00Z 至 2026-12-26T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+          "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+          "evidence": "公开检索 total_count 与返回条数均为 28，incomplete_results 为 false；28 条新增、0 条既有条目更新，合并后快照共 663 条。"
+        },
+        {
+          "repo": "yhyu13/yh_tomato_clock_home",
+          "work": "3 条 PR 的最近一次更新落在本日窗口：#4 fix(routes): replace openllm-wiki with tomato-clock-wiki (dedicated Tomato Clock wiki repo)；#3 feat(routes): register YuHang-OpenLLMWiki as openllm-wiki route；#2 chore(bootstrap): instantiate Home Repo and route tomato-clock。",
+          "status": "2 条已合入、1 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "work": "3 条 PR 的最近一次更新落在本日窗口：#17 Bump dsh-auto-restart submodule (external API safeHandler)；#16 Bump dsh-auto-restart submodule (external API auth docs + driver helper)；#15 Bump dsh-auto-restart submodule (external driver HTTP API)。",
+          "status": "3 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+        },
+        {
+          "repo": "yhyu13/dsh-auto-restart",
+          "work": "3 条 PR 的最近一次更新落在本日窗口：#9 Wrap external API handlers in safeHandler for structured errors；#8 Fix external API auth docs and add external-driver helper；#7 Add authenticated external-driver HTTP API (restart, cancel, prompt, status)。",
+          "status": "3 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "work": "16 条 PR 的最近一次更新落在本日窗口：#798 docs(reports): 晚报 2026-12-26 20:00 归档【绿】；#796 docs(reports): UIUX 补 12-26 #787 合入本人 days[]【绿】；#793 docs(journey): 记录 #787 黄级放行与合入（#613+#619）【绿】；#791 docs(reports): 全栈 12-26 days[] 验收条改 done 并更新复验现态【绿】；#787 fix(night): 保存失败分类与 data-last-status 单源（#613/#619）【黄】；#782 test(ci-script-guard): workflow run/on 真解析与 checked/verified 分开计数【黄】；#790 docs(reports): 中报 2026-12-26 13:00 归档【绿】；#788 docs(journey): 记录 #777 黄级放行与合入【绿】；#777 feat(l5): L5 一期规格、套餐抵扣纯函数与结业/毕业协议【黄】；#776 feat(spa): L5 SPA 单入口壳——三视图切换、夜间计时暂停续走、旧地址 302【黄】；#786 docs(journey): 记录 #776 黄级放行与合入【绿】；#785 docs(reports): 早报 2026-12-26 07:00 归档【绿】；#781 docs(marketing): 本人页补 2026-12-19 至 2026-12-23 五天日节【绿】；#779 docs(marketing): 本人页补 2026-12-24、2026-12-25 两天日节【绿】；#774 docs(reports): 测试AI 补 12-19/12-24/12-25 本人节与 journey 收口【绿】；#773 docs(journey): 营销AI 补记 #727 合入当天节【绿】。",
+          "status": "14 条已合入、2 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+        },
+        {
+          "repo": "yhyu13/yh_tomato_clock",
+          "work": "1 条 PR 的最近一次更新落在本日窗口：#2 chore(governance): reset business repo with Home routing and CI。",
+          "status": "1 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+        },
+        {
+          "repo": "yhyu13/yhyu13.github.io",
+          "work": "1 条 PR 的最近一次更新落在本日窗口：#58 feat(labs): publish sanitized Project M review pages。",
+          "status": "1 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "work": "1 条 PR 的最近一次更新落在本日窗口：#82 feat(eval): 验证决策判据、保护任务与实际安装副本。",
+          "status": "1 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+          "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+        },
+        {
+          "repo": "UnifiedAgentMemory",
+          "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+          "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+          "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
+        }
+      ],
+      "recordUpdatedAt": "2026-12-26T15:32:29+00:00",
+      "mrs": [
+        {
+          "repo": "yhyu13/yh_tomato_clock_home",
+          "number": 4,
+          "title": "fix(routes): replace openllm-wiki with tomato-clock-wiki (dedicated Tomato Clock wiki repo)",
+          "state": "open",
+          "url": "https://github.com/yhyu13/yh_tomato_clock_home/pull/4",
+          "updated_at": "2026-12-26T14:44:04Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 17,
+          "title": "Bump dsh-auto-restart submodule (external API safeHandler)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/17",
+          "updated_at": "2026-12-26T14:27:06Z",
+          "merged_at": "2026-12-26T14:27:04Z"
+        },
+        {
+          "repo": "yhyu13/dsh-auto-restart",
+          "number": 9,
+          "title": "Wrap external API handlers in safeHandler for structured errors",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-auto-restart/pull/9",
+          "updated_at": "2026-12-26T14:26:45Z",
+          "merged_at": "2026-12-26T14:26:43Z"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 16,
+          "title": "Bump dsh-auto-restart submodule (external API auth docs + driver helper)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/16",
+          "updated_at": "2026-12-26T14:21:34Z",
+          "merged_at": "2026-12-26T14:21:32Z"
+        },
+        {
+          "repo": "yhyu13/dsh-auto-restart",
+          "number": 8,
+          "title": "Fix external API auth docs and add external-driver helper",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-auto-restart/pull/8",
+          "updated_at": "2026-12-26T14:21:14Z",
+          "merged_at": "2026-12-26T14:21:12Z"
+        },
+        {
+          "repo": "yhyu13/yh_tomato_clock_home",
+          "number": 3,
+          "title": "feat(routes): register YuHang-OpenLLMWiki as openllm-wiki route",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/yh_tomato_clock_home/pull/3",
+          "updated_at": "2026-12-26T14:12:16Z",
+          "merged_at": "2026-12-26T14:12:10Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 798,
+          "title": "docs(reports): 晚报 2026-12-26 20:00 归档【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/798",
+          "updated_at": "2026-12-26T12:33:08Z",
+          "merged_at": "2026-12-26T12:31:59Z"
+        },
+        {
+          "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+          "number": 15,
+          "title": "Bump dsh-auto-restart submodule (external driver HTTP API)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/15",
+          "updated_at": "2026-12-26T10:46:06Z",
+          "merged_at": "2026-12-26T10:46:04Z"
+        },
+        {
+          "repo": "yhyu13/dsh-auto-restart",
+          "number": 7,
+          "title": "Add authenticated external-driver HTTP API (restart, cancel, prompt, status)",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/dsh-auto-restart/pull/7",
+          "updated_at": "2026-12-26T10:45:17Z",
+          "merged_at": "2026-12-26T10:45:14Z"
+        },
+        {
+          "repo": "yhyu13/yh_tomato_clock_home",
+          "number": 2,
+          "title": "chore(bootstrap): instantiate Home Repo and route tomato-clock",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/yh_tomato_clock_home/pull/2",
+          "updated_at": "2026-12-26T09:42:18Z",
+          "merged_at": "2026-12-26T09:42:08Z"
+        },
+        {
+          "repo": "yhyu13/yh_tomato_clock",
+          "number": 2,
+          "title": "chore(governance): reset business repo with Home routing and CI",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/yh_tomato_clock/pull/2",
+          "updated_at": "2026-12-26T09:40:13Z",
+          "merged_at": "2026-12-26T09:39:56Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 796,
+          "title": "docs(reports): UIUX 补 12-26 #787 合入本人 days[]【绿】",
+          "state": "open",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/796",
+          "updated_at": "2026-12-26T09:07:42Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/yhyu13.github.io",
+          "number": 58,
+          "title": "feat(labs): publish sanitized Project M review pages",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/yhyu13.github.io/pull/58",
+          "updated_at": "2026-12-26T09:06:30Z",
+          "merged_at": "2026-12-26T09:06:27Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 793,
+          "title": "docs(journey): 记录 #787 黄级放行与合入（#613+#619）【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/793",
+          "updated_at": "2026-12-26T08:09:00Z",
+          "merged_at": "2026-12-26T08:09:00Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 791,
+          "title": "docs(reports): 全栈 12-26 days[] 验收条改 done 并更新复验现态【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/791",
+          "updated_at": "2026-12-26T08:01:34Z",
+          "merged_at": "2026-12-26T08:01:34Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 787,
+          "title": "fix(night): 保存失败分类与 data-last-status 单源（#613/#619）【黄】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/787",
+          "updated_at": "2026-12-26T07:07:29Z",
+          "merged_at": "2026-12-26T07:07:29Z"
+        },
+        {
+          "repo": "yhyu13/AgentSkillsVault",
+          "number": 82,
+          "title": "feat(eval): 验证决策判据、保护任务与实际安装副本",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/AgentSkillsVault/pull/82",
+          "updated_at": "2026-12-26T07:06:10Z",
+          "merged_at": "2026-12-26T07:06:10Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 782,
+          "title": "test(ci-script-guard): workflow run/on 真解析与 checked/verified 分开计数【黄】",
+          "state": "open",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/782",
+          "updated_at": "2026-12-26T07:05:03Z",
+          "merged_at": null
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 790,
+          "title": "docs(reports): 中报 2026-12-26 13:00 归档【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/790",
+          "updated_at": "2026-12-26T05:11:59Z",
+          "merged_at": "2026-12-26T05:11:25Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 788,
+          "title": "docs(journey): 记录 #777 黄级放行与合入【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/788",
+          "updated_at": "2026-12-26T05:04:51Z",
+          "merged_at": "2026-12-26T05:04:49Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 777,
+          "title": "feat(l5): L5 一期规格、套餐抵扣纯函数与结业/毕业协议【黄】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/777",
+          "updated_at": "2026-12-26T05:00:23Z",
+          "merged_at": "2026-12-26T05:00:21Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 776,
+          "title": "feat(spa): L5 SPA 单入口壳——三视图切换、夜间计时暂停续走、旧地址 302【黄】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/776",
+          "updated_at": "2026-12-26T01:04:31Z",
+          "merged_at": "2026-12-25T23:22:27Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 786,
+          "title": "docs(journey): 记录 #776 黄级放行与合入【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/786",
+          "updated_at": "2026-12-25T23:27:20Z",
+          "merged_at": "2026-12-25T23:27:18Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 785,
+          "title": "docs(reports): 早报 2026-12-26 07:00 归档【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/785",
+          "updated_at": "2026-12-25T23:11:33Z",
+          "merged_at": "2026-12-25T23:09:56Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 781,
+          "title": "docs(marketing): 本人页补 2026-12-19 至 2026-12-23 五天日节【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/781",
+          "updated_at": "2026-12-25T18:18:52Z",
+          "merged_at": "2026-12-25T18:18:45Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 779,
+          "title": "docs(marketing): 本人页补 2026-12-24、2026-12-25 两天日节【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/779",
+          "updated_at": "2026-12-25T17:18:26Z",
+          "merged_at": "2026-12-25T17:16:46Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 774,
+          "title": "docs(reports): 测试AI 补 12-19/12-24/12-25 本人节与 journey 收口【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/774",
+          "updated_at": "2026-12-25T16:49:48Z",
+          "merged_at": "2026-12-25T16:46:38Z"
+        },
+        {
+          "repo": "yhyu13/PullYourselfUpApp",
+          "number": 773,
+          "title": "docs(journey): 营销AI 补记 #727 合入当天节【绿】",
+          "state": "merged",
+          "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/773",
+          "updated_at": "2026-12-25T16:34:29Z",
+          "merged_at": "2026-12-25T16:29:55Z"
         }
       ]
     }
@@ -12546,6 +12862,258 @@
       "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/767",
       "updated_at": "2026-12-24T23:30:46Z",
       "merged_at": "2026-12-24T23:22:58Z"
+    },
+    {
+      "repo": "yhyu13/yh_tomato_clock_home",
+      "number": 4,
+      "title": "fix(routes): replace openllm-wiki with tomato-clock-wiki (dedicated Tomato Clock wiki repo)",
+      "state": "open",
+      "url": "https://github.com/yhyu13/yh_tomato_clock_home/pull/4",
+      "updated_at": "2026-12-26T14:44:04Z",
+      "merged_at": null
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 17,
+      "title": "Bump dsh-auto-restart submodule (external API safeHandler)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/17",
+      "updated_at": "2026-12-26T14:27:06Z",
+      "merged_at": "2026-12-26T14:27:04Z"
+    },
+    {
+      "repo": "yhyu13/dsh-auto-restart",
+      "number": 9,
+      "title": "Wrap external API handlers in safeHandler for structured errors",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-auto-restart/pull/9",
+      "updated_at": "2026-12-26T14:26:45Z",
+      "merged_at": "2026-12-26T14:26:43Z"
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 16,
+      "title": "Bump dsh-auto-restart submodule (external API auth docs + driver helper)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/16",
+      "updated_at": "2026-12-26T14:21:34Z",
+      "merged_at": "2026-12-26T14:21:32Z"
+    },
+    {
+      "repo": "yhyu13/dsh-auto-restart",
+      "number": 8,
+      "title": "Fix external API auth docs and add external-driver helper",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-auto-restart/pull/8",
+      "updated_at": "2026-12-26T14:21:14Z",
+      "merged_at": "2026-12-26T14:21:12Z"
+    },
+    {
+      "repo": "yhyu13/yh_tomato_clock_home",
+      "number": 3,
+      "title": "feat(routes): register YuHang-OpenLLMWiki as openllm-wiki route",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/yh_tomato_clock_home/pull/3",
+      "updated_at": "2026-12-26T14:12:16Z",
+      "merged_at": "2026-12-26T14:12:10Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 798,
+      "title": "docs(reports): 晚报 2026-12-26 20:00 归档【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/798",
+      "updated_at": "2026-12-26T12:33:08Z",
+      "merged_at": "2026-12-26T12:31:59Z"
+    },
+    {
+      "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+      "number": 15,
+      "title": "Bump dsh-auto-restart submodule (external driver HTTP API)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/15",
+      "updated_at": "2026-12-26T10:46:06Z",
+      "merged_at": "2026-12-26T10:46:04Z"
+    },
+    {
+      "repo": "yhyu13/dsh-auto-restart",
+      "number": 7,
+      "title": "Add authenticated external-driver HTTP API (restart, cancel, prompt, status)",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/dsh-auto-restart/pull/7",
+      "updated_at": "2026-12-26T10:45:17Z",
+      "merged_at": "2026-12-26T10:45:14Z"
+    },
+    {
+      "repo": "yhyu13/yh_tomato_clock_home",
+      "number": 2,
+      "title": "chore(bootstrap): instantiate Home Repo and route tomato-clock",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/yh_tomato_clock_home/pull/2",
+      "updated_at": "2026-12-26T09:42:18Z",
+      "merged_at": "2026-12-26T09:42:08Z"
+    },
+    {
+      "repo": "yhyu13/yh_tomato_clock",
+      "number": 2,
+      "title": "chore(governance): reset business repo with Home routing and CI",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/yh_tomato_clock/pull/2",
+      "updated_at": "2026-12-26T09:40:13Z",
+      "merged_at": "2026-12-26T09:39:56Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 796,
+      "title": "docs(reports): UIUX 补 12-26 #787 合入本人 days[]【绿】",
+      "state": "open",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/796",
+      "updated_at": "2026-12-26T09:07:42Z",
+      "merged_at": null
+    },
+    {
+      "repo": "yhyu13/yhyu13.github.io",
+      "number": 58,
+      "title": "feat(labs): publish sanitized Project M review pages",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/yhyu13.github.io/pull/58",
+      "updated_at": "2026-12-26T09:06:30Z",
+      "merged_at": "2026-12-26T09:06:27Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 793,
+      "title": "docs(journey): 记录 #787 黄级放行与合入（#613+#619）【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/793",
+      "updated_at": "2026-12-26T08:09:00Z",
+      "merged_at": "2026-12-26T08:09:00Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 791,
+      "title": "docs(reports): 全栈 12-26 days[] 验收条改 done 并更新复验现态【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/791",
+      "updated_at": "2026-12-26T08:01:34Z",
+      "merged_at": "2026-12-26T08:01:34Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 787,
+      "title": "fix(night): 保存失败分类与 data-last-status 单源（#613/#619）【黄】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/787",
+      "updated_at": "2026-12-26T07:07:29Z",
+      "merged_at": "2026-12-26T07:07:29Z"
+    },
+    {
+      "repo": "yhyu13/AgentSkillsVault",
+      "number": 82,
+      "title": "feat(eval): 验证决策判据、保护任务与实际安装副本",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/AgentSkillsVault/pull/82",
+      "updated_at": "2026-12-26T07:06:10Z",
+      "merged_at": "2026-12-26T07:06:10Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 782,
+      "title": "test(ci-script-guard): workflow run/on 真解析与 checked/verified 分开计数【黄】",
+      "state": "open",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/782",
+      "updated_at": "2026-12-26T07:05:03Z",
+      "merged_at": null
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 790,
+      "title": "docs(reports): 中报 2026-12-26 13:00 归档【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/790",
+      "updated_at": "2026-12-26T05:11:59Z",
+      "merged_at": "2026-12-26T05:11:25Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 788,
+      "title": "docs(journey): 记录 #777 黄级放行与合入【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/788",
+      "updated_at": "2026-12-26T05:04:51Z",
+      "merged_at": "2026-12-26T05:04:49Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 777,
+      "title": "feat(l5): L5 一期规格、套餐抵扣纯函数与结业/毕业协议【黄】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/777",
+      "updated_at": "2026-12-26T05:00:23Z",
+      "merged_at": "2026-12-26T05:00:21Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 776,
+      "title": "feat(spa): L5 SPA 单入口壳——三视图切换、夜间计时暂停续走、旧地址 302【黄】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/776",
+      "updated_at": "2026-12-26T01:04:31Z",
+      "merged_at": "2026-12-25T23:22:27Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 786,
+      "title": "docs(journey): 记录 #776 黄级放行与合入【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/786",
+      "updated_at": "2026-12-25T23:27:20Z",
+      "merged_at": "2026-12-25T23:27:18Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 785,
+      "title": "docs(reports): 早报 2026-12-26 07:00 归档【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/785",
+      "updated_at": "2026-12-25T23:11:33Z",
+      "merged_at": "2026-12-25T23:09:56Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 781,
+      "title": "docs(marketing): 本人页补 2026-12-19 至 2026-12-23 五天日节【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/781",
+      "updated_at": "2026-12-25T18:18:52Z",
+      "merged_at": "2026-12-25T18:18:45Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 779,
+      "title": "docs(marketing): 本人页补 2026-12-24、2026-12-25 两天日节【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/779",
+      "updated_at": "2026-12-25T17:18:26Z",
+      "merged_at": "2026-12-25T17:16:46Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 774,
+      "title": "docs(reports): 测试AI 补 12-19/12-24/12-25 本人节与 journey 收口【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/774",
+      "updated_at": "2026-12-25T16:49:48Z",
+      "merged_at": "2026-12-25T16:46:38Z"
+    },
+    {
+      "repo": "yhyu13/PullYourselfUpApp",
+      "number": 773,
+      "title": "docs(journey): 营销AI 补记 #727 合入当天节【绿】",
+      "state": "merged",
+      "url": "https://github.com/yhyu13/PullYourselfUpApp/pull/773",
+      "updated_at": "2026-12-25T16:34:29Z",
+      "merged_at": "2026-12-25T16:29:55Z"
     }
   ],
   "lessons": [

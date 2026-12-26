@@ -1190,5 +1190,66 @@
         "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "window": "2026-12-26 00:00 → 2026-12-26 23:30（上海时间）",
+    "summary": "这一天由定时任务在 23:30（上海时间）收口，当天无任务内更新（除本次收口外，没有可核实的其他任务内改动）。公开检索 author:yhyu13 且最近一次更新落在当天窗口的 PR 共 28 条：25 条已合入、3 条仍开放、0 条关闭未合入，分布在 7 个仓库（yhyu13/yh_tomato_clock_home 3 条、yhyu13/YuHang-DSH-Plugin-Repo 3 条、yhyu13/dsh-auto-restart 3 条、yhyu13/PullYourselfUpApp 16 条、yhyu13/yh_tomato_clock 1 条、yhyu13/yhyu13.github.io 1 条、yhyu13/AgentSkillsVault 1 条）。28 条均为快照首次收录，prs_raw.json 从 635 增至 663。这些 PR 是你名下的公开更新，不是本任务单独产生的。记忆库本轮只读，16 条经验仍为候选，没有批准任何一条。",
+    "items": [
+      {
+        "repo": "yhyu13/agent-work-log",
+        "work": "按上海日期 2026-12-26 执行 23:30 定时记录：公开检索 author:yhyu13 且 updated 落在 2026-12-25T16:00:00Z 至 2026-12-26T15:59:59Z 的 PR，只保留链接、编号、标题、状态、更新时间、合入时间六个字段，按链接合并进 prs_raw.json；同一条 PR 只出现在最近一次更新的那天。随后重跑构建脚本生成 latest.json、公开 SQLite/SQL 与 index.html。",
+        "status": "只发布本仓脱敏投影；不改个人主页仓库，不提交 .github/workflows，不批准记忆库经验，不新建 MCP 或 skill，不强推。",
+        "evidence": "公开检索 total_count 与返回条数均为 28，incomplete_results 为 false；28 条新增、0 条既有条目更新，合并后快照共 663 条。"
+      },
+      {
+        "repo": "yhyu13/yh_tomato_clock_home",
+        "work": "3 条 PR 的最近一次更新落在本日窗口：#4 fix(routes): replace openllm-wiki with tomato-clock-wiki (dedicated Tomato Clock wiki repo)；#3 feat(routes): register YuHang-OpenLLMWiki as openllm-wiki route；#2 chore(bootstrap): instantiate Home Repo and route tomato-clock。",
+        "status": "2 条已合入、1 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+      },
+      {
+        "repo": "yhyu13/YuHang-DSH-Plugin-Repo",
+        "work": "3 条 PR 的最近一次更新落在本日窗口：#17 Bump dsh-auto-restart submodule (external API safeHandler)；#16 Bump dsh-auto-restart submodule (external API auth docs + driver helper)；#15 Bump dsh-auto-restart submodule (external driver HTTP API)。",
+        "status": "3 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+      },
+      {
+        "repo": "yhyu13/dsh-auto-restart",
+        "work": "3 条 PR 的最近一次更新落在本日窗口：#9 Wrap external API handlers in safeHandler for structured errors；#8 Fix external API auth docs and add external-driver helper；#7 Add authenticated external-driver HTTP API (restart, cancel, prompt, status)。",
+        "status": "3 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+      },
+      {
+        "repo": "yhyu13/PullYourselfUpApp",
+        "work": "16 条 PR 的最近一次更新落在本日窗口：#798 docs(reports): 晚报 2026-12-26 20:00 归档【绿】；#796 docs(reports): UIUX 补 12-26 #787 合入本人 days[]【绿】；#793 docs(journey): 记录 #787 黄级放行与合入（#613+#619）【绿】；#791 docs(reports): 全栈 12-26 days[] 验收条改 done 并更新复验现态【绿】；#787 fix(night): 保存失败分类与 data-last-status 单源（#613/#619）【黄】；#782 test(ci-script-guard): workflow run/on 真解析与 checked/verified 分开计数【黄】；#790 docs(reports): 中报 2026-12-26 13:00 归档【绿】；#788 docs(journey): 记录 #777 黄级放行与合入【绿】；#777 feat(l5): L5 一期规格、套餐抵扣纯函数与结业/毕业协议【黄】；#776 feat(spa): L5 SPA 单入口壳——三视图切换、夜间计时暂停续走、旧地址 302【黄】；#786 docs(journey): 记录 #776 黄级放行与合入【绿】；#785 docs(reports): 早报 2026-12-26 07:00 归档【绿】；#781 docs(marketing): 本人页补 2026-12-19 至 2026-12-23 五天日节【绿】；#779 docs(marketing): 本人页补 2026-12-24、2026-12-25 两天日节【绿】；#774 docs(reports): 测试AI 补 12-19/12-24/12-25 本人节与 journey 收口【绿】；#773 docs(journey): 营销AI 补记 #727 合入当天节【绿】。",
+        "status": "14 条已合入、2 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+      },
+      {
+        "repo": "yhyu13/yh_tomato_clock",
+        "work": "1 条 PR 的最近一次更新落在本日窗口：#2 chore(governance): reset business repo with Home routing and CI。",
+        "status": "1 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+      },
+      {
+        "repo": "yhyu13/yhyu13.github.io",
+        "work": "1 条 PR 的最近一次更新落在本日窗口：#58 feat(labs): publish sanitized Project M review pages。",
+        "status": "1 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+      },
+      {
+        "repo": "yhyu13/AgentSkillsVault",
+        "work": "1 条 PR 的最近一次更新落在本日窗口：#82 feat(eval): 验证决策判据、保护任务与实际安装副本。",
+        "status": "1 条已合入、0 条仍开放、0 条关闭未合入。只记录公开元数据，不改动该仓库，不写入 issue 正文。",
+        "evidence": "公开搜索结果的 html_url、number、title、state、updated_at 与 pull_request.merged_at；这些条目均为快照首次收录。"
+      },
+      {
+        "repo": "UnifiedAgentMemory",
+        "work": "本轮没有新增经验；对记忆库只读，没有写入，也没有批准任何经验。",
+        "status": "16 条全部为 candidate，没有 approved 或 adopted；没有新建 MCP 或 skill。",
+        "evidence": "只读 sqlite 的 lessons 计数为 16，status 去重后为 ['candidate']；数据库修改时间为 2026-11-30T19:00:35+08:00（上海时间）。"
+      }
+    ]
   }
 ]

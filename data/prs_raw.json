@@ -1,5 +1,5 @@
 {
-  "total_count": 635,
+  "total_count": 663,
   "incomplete_results": false,
   "items": [
     {
@@ -6350,6 +6350,286 @@
       "updated_at": "2026-12-24T23:30:46Z",
       "pull_request": {
         "merged_at": "2026-12-24T23:22:58Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/yh_tomato_clock_home/pull/4",
+      "number": 4,
+      "title": "fix(routes): replace openllm-wiki with tomato-clock-wiki (dedicated Tomato Clock wiki repo)",
+      "state": "open",
+      "updated_at": "2026-12-26T14:44:04Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/17",
+      "number": 17,
+      "title": "Bump dsh-auto-restart submodule (external API safeHandler)",
+      "state": "closed",
+      "updated_at": "2026-12-26T14:27:06Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T14:27:04Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-auto-restart/pull/9",
+      "number": 9,
+      "title": "Wrap external API handlers in safeHandler for structured errors",
+      "state": "closed",
+      "updated_at": "2026-12-26T14:26:45Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T14:26:43Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/16",
+      "number": 16,
+      "title": "Bump dsh-auto-restart submodule (external API auth docs + driver helper)",
+      "state": "closed",
+      "updated_at": "2026-12-26T14:21:34Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T14:21:32Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-auto-restart/pull/8",
+      "number": 8,
+      "title": "Fix external API auth docs and add external-driver helper",
+      "state": "closed",
+      "updated_at": "2026-12-26T14:21:14Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T14:21:12Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/yh_tomato_clock_home/pull/3",
+      "number": 3,
+      "title": "feat(routes): register YuHang-OpenLLMWiki as openllm-wiki route",
+      "state": "closed",
+      "updated_at": "2026-12-26T14:12:16Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T14:12:10Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/798",
+      "number": 798,
+      "title": "docs(reports): 晚报 2026-12-26 20:00 归档【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-26T12:33:08Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T12:31:59Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/YuHang-DSH-Plugin-Repo/pull/15",
+      "number": 15,
+      "title": "Bump dsh-auto-restart submodule (external driver HTTP API)",
+      "state": "closed",
+      "updated_at": "2026-12-26T10:46:06Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T10:46:04Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/dsh-auto-restart/pull/7",
+      "number": 7,
+      "title": "Add authenticated external-driver HTTP API (restart, cancel, prompt, status)",
+      "state": "closed",
+      "updated_at": "2026-12-26T10:45:17Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T10:45:14Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/yh_tomato_clock_home/pull/2",
+      "number": 2,
+      "title": "chore(bootstrap): instantiate Home Repo and route tomato-clock",
+      "state": "closed",
+      "updated_at": "2026-12-26T09:42:18Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T09:42:08Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/yh_tomato_clock/pull/2",
+      "number": 2,
+      "title": "chore(governance): reset business repo with Home routing and CI",
+      "state": "closed",
+      "updated_at": "2026-12-26T09:40:13Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T09:39:56Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/796",
+      "number": 796,
+      "title": "docs(reports): UIUX 补 12-26 #787 合入本人 days[]【绿】",
+      "state": "open",
+      "updated_at": "2026-12-26T09:07:42Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/yhyu13.github.io/pull/58",
+      "number": 58,
+      "title": "feat(labs): publish sanitized Project M review pages",
+      "state": "closed",
+      "updated_at": "2026-12-26T09:06:30Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T09:06:27Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/793",
+      "number": 793,
+      "title": "docs(journey): 记录 #787 黄级放行与合入（#613+#619）【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-26T08:09:00Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T08:09:00Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/791",
+      "number": 791,
+      "title": "docs(reports): 全栈 12-26 days[] 验收条改 done 并更新复验现态【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-26T08:01:34Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T08:01:34Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/787",
+      "number": 787,
+      "title": "fix(night): 保存失败分类与 data-last-status 单源（#613/#619）【黄】",
+      "state": "closed",
+      "updated_at": "2026-12-26T07:07:29Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T07:07:29Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/AgentSkillsVault/pull/82",
+      "number": 82,
+      "title": "feat(eval): 验证决策判据、保护任务与实际安装副本",
+      "state": "closed",
+      "updated_at": "2026-12-26T07:06:10Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T07:06:10Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/782",
+      "number": 782,
+      "title": "test(ci-script-guard): workflow run/on 真解析与 checked/verified 分开计数【黄】",
+      "state": "open",
+      "updated_at": "2026-12-26T07:05:03Z",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/790",
+      "number": 790,
+      "title": "docs(reports): 中报 2026-12-26 13:00 归档【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-26T05:11:59Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T05:11:25Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/788",
+      "number": 788,
+      "title": "docs(journey): 记录 #777 黄级放行与合入【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-26T05:04:51Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T05:04:49Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/777",
+      "number": 777,
+      "title": "feat(l5): L5 一期规格、套餐抵扣纯函数与结业/毕业协议【黄】",
+      "state": "closed",
+      "updated_at": "2026-12-26T05:00:23Z",
+      "pull_request": {
+        "merged_at": "2026-12-26T05:00:21Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/776",
+      "number": 776,
+      "title": "feat(spa): L5 SPA 单入口壳——三视图切换、夜间计时暂停续走、旧地址 302【黄】",
+      "state": "closed",
+      "updated_at": "2026-12-26T01:04:31Z",
+      "pull_request": {
+        "merged_at": "2026-12-25T23:22:27Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/786",
+      "number": 786,
+      "title": "docs(journey): 记录 #776 黄级放行与合入【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-25T23:27:20Z",
+      "pull_request": {
+        "merged_at": "2026-12-25T23:27:18Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/785",
+      "number": 785,
+      "title": "docs(reports): 早报 2026-12-26 07:00 归档【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-25T23:11:33Z",
+      "pull_request": {
+        "merged_at": "2026-12-25T23:09:56Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/781",
+      "number": 781,
+      "title": "docs(marketing): 本人页补 2026-12-19 至 2026-12-23 五天日节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-25T18:18:52Z",
+      "pull_request": {
+        "merged_at": "2026-12-25T18:18:45Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/779",
+      "number": 779,
+      "title": "docs(marketing): 本人页补 2026-12-24、2026-12-25 两天日节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-25T17:18:26Z",
+      "pull_request": {
+        "merged_at": "2026-12-25T17:16:46Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/774",
+      "number": 774,
+      "title": "docs(reports): 测试AI 补 12-19/12-24/12-25 本人节与 journey 收口【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-25T16:49:48Z",
+      "pull_request": {
+        "merged_at": "2026-12-25T16:46:38Z"
+      }
+    },
+    {
+      "html_url": "https://github.com/yhyu13/PullYourselfUpApp/pull/773",
+      "number": 773,
+      "title": "docs(journey): 营销AI 补记 #727 合入当天节【绿】",
+      "state": "closed",
+      "updated_at": "2026-12-25T16:34:29Z",
+      "pull_request": {
+        "merged_at": "2026-12-25T16:29:55Z"
       }
     }
   ],
